@@ -1,1 +1,33 @@
-Welcome to the RoamView wiki!
+**RoamView Wiki**
+
+- [Home](Home)
+- [1. Introduction](Introduction)
+- [2. Project Proposal](Project-Proposal)
+- [3. Backlog](Backlog)
+- **4. Sprint Summaries**
+  - [Overview](Sprints-Summaries)
+- **5. Architecture**
+  - [Overview](Architecture)
+  - [Hardware Architecture](Hardware-Architecture)
+  - [Component Specification](Component-Specification)
+  - [Communication System](Communication-System)
+  - [Software Architecture](Software-Architecture)
+  - [Domain Model](Domain-Model)
+  - [ER Diagram](ER-Diagram)
+  - [Class Diagram](Class-Diagram)
+  - [Design Patterns](Design-Patterns)
+  - [External Libraries](External-Libraries)
+- **6. UI Design**
+  - [Overview](User-Interface-Design)
+  - [Mockups](Mockups)
+- **7. Testing**
+  - [Overview](Testing-Plan-and-Report)
+  - [Hardware & Sensor Testing](Hardware-Testing)
+  - [Test Coverage](Test-Code-Coverage)
+  - [Acceptance Testing](Acceptance-Testing)
+  - [Usability Testing](Usability-Testing)
+- [8. Defect Tracking](Defect-Tracking-Report)
+- [9. Code Review Report](Code-Review-Report)
+- [10. Refactoring Report](Refactoring-Report)
+- [11. Quality Measurements](Quality-Measurements)
+- [12. Ethics & Accountability](Professional-Ethics-and-Accountability)
