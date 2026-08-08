@@ -8,7 +8,7 @@ Overview table of all sprints. Link out to each individual sprint page for detai
 | [Sprint 2](Sprint-2-Summary) |05-09-2026 | | |
 | [Sprint 3](Sprint-3-Summary) |19-09-2026 | | |
 | [Sprint 4](Sprint-4-Summary) |03-10-2026 | | |
-| [Sprint 5](Sprint-5-Summary) |17-10-2026 | | |
+| [Sprint 5](Sprint-5-Summary) |17-10-2026 | | | 
 | [Sprint 6](Sprint-6-Summary) |31-10-2026 | | |
 | [Sprint 7](Sprint-7-Summary) |14-11-2026 | | |
 | [Sprint 8](Sprint-8-Summary) |28-11-2026 | | |
