@@ -3,5 +3,4 @@ The most up to date version of the use case diagrams [can be viewed here](https:
 ## User Operations (Dashboard)
 <img width="100%" height="50%" alt="image" src="https://github.com/user-attachments/assets/0acbdfd5-da17-4c90-bc72-b009e2e0858b" />
 
-## Access 3D Meshes
-
+## On-Site Admin Operations
