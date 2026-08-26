@@ -13,7 +13,10 @@
 ## Key Frameworks & Libraries
 See [External Libraries](External-Libraries) for the full list (ROS 2, Nav2, SLAM framework, COLMAP, OpenMVS, Three.js, Cesium 3D Tiles, React, React Native, PostgreSQL, Node.js).
 
-## Use Cases and Requirement
+## Requirement and Capacity Estimation
+Assume
+
+## Use Cases
 The most up to date version of the use case diagrams [can be viewed here](https://online.visual-paradigm.com/share.jsp?id=333938323731352d3133). Please contact [@RealBJr](https://github.com/RealBJr) for editing access to this artifact.
 
 ## General User Operations (Dashboard)
