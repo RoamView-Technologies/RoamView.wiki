@@ -23,6 +23,6 @@ Limited to use cases the actors (User / On-Site Admin) directly interact with in
 | UC-GU06 | GU | Load mesh scans history | — | Extend | UC-GU07 |
 | UC-GU07 | GU | Compare mesh version | — | — | — |
 | UC-OA01 | OA | Schedule Inspections | On-Site Admin | Include | UC-OA02 |
-| UC-OA03 | OA | Auth | — | — | — |
-| UC-OA04 | OA | Load Generated Meshes | On-Site Admin | Include | UC-OA03 |
-| UC-OA05 | OA | Annotate Generated Mesh | — | — | — |
+| UC-OA02 | OA | Auth | — | — | — |
+| UC-OA03 | OA | Load Generated Meshes | On-Site Admin | Include | UC-OA04 |
+| UC-OA04 | OA | Annotate Generated Mesh | — | — | — |
