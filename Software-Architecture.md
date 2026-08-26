@@ -32,13 +32,16 @@ Limited to use cases the actors (User / On-Site Admin) directly interact with in
 | ID | Diagram | Use Case | Actor(s) | Relationship | Related ID |
 |---|---|---|---|---|---|
 | UC-GU01 | GU | Live Walkthrough | User, On-Site Admin | Include | UC-GU03 |
-| UC-GU02 | GU | Setup Remote Control | — | — | — |
-| UC-GU03 | GU | Auth | — | — | — |
-| UC-GU04 | GU | Load publicly available Meshes | — | — | — |
-| UC-GU05 | GU | Load authorized private Meshes | — | Extend | UC-GU06 |
-| UC-GU06 | GU | Load mesh scans history | — | Extend | UC-GU07 |
-| UC-GU07 | GU | Compare mesh version | — | — | — |
+| UC-GU02 | GU | Auth | User, On-Site Admin | — | — |
+| UC-GU03 | GU | Load publicly available Meshes | User, On-Site Admin | — | — |
+| UC-GU04 | GU | Load authorized private Meshes | User, On-Site Admin | Extend | UC-GU06 |
+| UC-GU05 | GU | Load mesh scans history | User, On-Site Admin | Extend | UC-GU07 |
+| UC-GU06 | GU | Compare mesh version | User, On-Site Admin | — | — |
+| UC-GU07 | GU | Send Video Stream | Robot | — | — |
+| UC-GU08 | GU | Send Video Recording | Robot | — | — |
+| UC-GU09 | GU | Compare mesh version | Robot | — | — |
+| UC-GU10 | GU | Send 3D mesh | Robot | — | — |
 | UC-OA01 | OA | Schedule Inspections | On-Site Admin | Include | UC-OA02 |
-| UC-OA02 | OA | Auth | — | — | — |
+| UC-OA02 | OA | Auth | On-Site Admin | — | — |
 | UC-OA03 | OA | Load Generated Meshes | On-Site Admin | Include | UC-OA04 |
-| UC-OA04 | OA | Annotate Generated Mesh | — | — | — |
+| UC-OA04 | OA | Annotate Generated Mesh | On-Site Admin | — | — |
