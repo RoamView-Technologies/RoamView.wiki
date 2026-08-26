@@ -33,4 +33,3 @@ Limited to use cases the actors (User / On-Site Admin) directly interact with in
 | UC-OA04 | OA | Load Generated Meshes | On-Site Admin | Include | UC-OA03 |
 | UC-OA04 | OA | Load Generated Meshes | On-Site Admin | Extend | UC-OA05 |
 | UC-OA05 | OA | Annotate Generated Mesh | — | — | — |
-
