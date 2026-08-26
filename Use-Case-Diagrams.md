@@ -15,21 +15,14 @@ Limited to use cases the actors (User / On-Site Admin) directly interact with in
 
 | ID | Diagram | Use Case | Actor(s) | Relationship | Related ID |
 |---|---|---|---|---|---|
-| UC-GU01 | GU | Live Walkthrough | User, On-Site Admin | Include | UC-GU02 |
 | UC-GU01 | GU | Live Walkthrough | User, On-Site Admin | Include | UC-GU03 |
 | UC-GU02 | GU | Setup Remote Control | — | — | — |
 | UC-GU03 | GU | Auth | — | — | — |
-| UC-GU04 | GU | Browse Meshes | On-Site Admin | Include | UC-GU05 |
-| UC-GU04 | GU | Browse Meshes | On-Site Admin | Include | UC-GU08 |
+| UC-GU04 | GU | Load publicly available Meshes | — | — | — |
 | UC-GU05 | GU | Load authorized private Meshes | — | Extend | UC-GU06 |
 | UC-GU06 | GU | Load mesh scans history | — | Extend | UC-GU07 |
 | UC-GU07 | GU | Compare mesh version | — | — | — |
-| UC-GU08 | GU | Load publicly available Meshes | — | — | — |
-| UC-GU09 | GU | Handle Live Feed | — | — | — |
 | UC-OA01 | OA | Schedule Inspections | On-Site Admin | Include | UC-OA02 |
-| UC-OA01 | OA | Schedule Inspections | On-Site Admin | Include | UC-OA03 |
-| UC-OA02 | OA | Autonomous Walkthrough | — | — | — |
 | UC-OA03 | OA | Auth | — | — | — |
 | UC-OA04 | OA | Load Generated Meshes | On-Site Admin | Include | UC-OA03 |
-| UC-OA04 | OA | Load Generated Meshes | On-Site Admin | Extend | UC-OA05 |
 | UC-OA05 | OA | Annotate Generated Mesh | — | — | — |
