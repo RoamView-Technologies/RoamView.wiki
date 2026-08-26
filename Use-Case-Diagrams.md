@@ -1,6 +1,6 @@
 The most up to date version of the use case diagrams [can be viewed here](https://online.visual-paradigm.com/share.jsp?id=333938323731352d3133). Please contact [@RealBJr](https://github.com/RealBJr) for editing access to this artifact.
 
-## User Operations (Dashboard)
+## General User Operations (Dashboard)
 <img width="100%" height="45%" alt="image" src="https://github.com/user-attachments/assets/eff4d567-ae64-4f68-bec6-b729c609a9f9" />
 
 ## On-Site Admin Operations
@@ -8,7 +8,7 @@ The most up to date version of the use case diagrams [can be viewed here](https:
 
 ## User-Facing Use Cases
 
-Limited to use cases the actors (User / On-Site Admin) directly interact with in the RoamView application layer — backend service internals (Processing Service, Ingestion Service) excluded. Good base set for sequence diagrams and scenarios.
+Limited to use cases the actors (User / On-Site Admin) directly interact with in the RoamView application layer; backend service internals (Processing Service, Ingestion Service) excluded. Good base set for sequence diagrams and scenarios.
 
 **Diagrams:** GU = General User Operations &nbsp;|&nbsp; OA = On-Site Admin Operations
 **Actors:** User, On-Site Admin
