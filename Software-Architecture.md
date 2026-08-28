@@ -22,12 +22,10 @@ The most up to date version of the use case diagrams [can be viewed here](https:
 ## On-Site Admin Operations
 <img width="100%" height="40%" alt="image" src="https://github.com/user-attachments/assets/cf264bbc-a01d-4afc-a1a9-f586cbc8891f" />
 
-## Requirement and Capacity Estimation
-- 1 robot
-- 100 DAU
-- 10 On-Site Admin
-- Users access around 5 meshes a day
-- On-Site Admins generate 1 mesh 
+## Non-Functional Requirements and Deployable Architecture
+
+### Ingestion Part
+<img width="1186" height="831" alt="image" src="https://github.com/user-attachments/assets/64162d57-77db-43cd-a1e8-253e79a1a6bb" />
 
 ## User-Facing Use Cases
 Limited to use cases the actors (User / On-Site Admin) directly interact with in the RoamView application layer; backend service internals (Processing Service, Ingestion Service) excluded. See [this diagram](https://online.visual-paradigm.com/share.jsp?id=333938323731352d3132) for more details.
@@ -69,5 +67,3 @@ Limited to use cases the actors (User / On-Site Admin) directly interact with in
 
 ### UC-OA03: Load Generated Meshes
 <img width="100%" height="84%" alt="image" src="https://github.com/user-attachments/assets/fc0ce82d-dc01-43ac-97fa-bef86d841eb1" />
-
-
