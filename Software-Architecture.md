@@ -1,7 +1,7 @@
 # 5.4 Software Architecture / System Overview
 
 ## High-Level Diagram
-> Insert Figure: Robot (Robot Software) → Ingestion Service → Object Storage / General Storage (Metadata) → Processing Service → Web Application / Mobile Application
+<img width="100%" height="50%" alt="image" src="https://github.com/user-attachments/assets/3dd75347-0f3f-4767-93b6-29b6abb8d7c3" />
 
 ## Components
 - **Robot Software:** runs onboard (ROS 2 nodes, SLAM, Nav2)
