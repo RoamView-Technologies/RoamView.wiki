@@ -1,7 +1,7 @@
 # 5.4 Software Architecture / System Overview
 
 ## High-Level Diagram
-<img width="100%" height="50%" alt="image" src="https://github.com/user-attachments/assets/3dd75347-0f3f-4767-93b6-29b6abb8d7c3" />
+<img width="75%" height="37.5%" alt="image" src="https://github.com/user-attachments/assets/3dd75347-0f3f-4767-93b6-29b6abb8d7c3" />
 
 ## Components
 - **Robot Software:** runs onboard (ROS 2 nodes, SLAM, Nav2)
@@ -17,15 +17,15 @@ See [External Libraries](External-Libraries) for the full list (ROS 2, Nav2, SLA
 The most up to date version of the use case diagrams [can be viewed here](https://online.visual-paradigm.com/share.jsp?id=333938323731352d3133). Please contact [@RealBJr](https://github.com/RealBJr) for editing access to this artifact.
 
 ## General User Operations (Dashboard)
-<img width="100%" height="45%" alt="image" src="https://github.com/user-attachments/assets/a3b2122c-bb40-4983-864b-21398c6d5a34" />
+<img width="75%" height="33.75%" alt="image" src="https://github.com/user-attachments/assets/a3b2122c-bb40-4983-864b-21398c6d5a34" />
 
 ## On-Site Admin Operations
-<img width="100%" height="40%" alt="image" src="https://github.com/user-attachments/assets/cf264bbc-a01d-4afc-a1a9-f586cbc8891f" />
+<img width="75%" height="30%" alt="image" src="https://github.com/user-attachments/assets/cf264bbc-a01d-4afc-a1a9-f586cbc8891f" />
 
 ## Non-Functional Requirements and Deployable Architecture
 
 ### Ingestion Part
-<img width="1186" height="831" alt="image" src="https://github.com/user-attachments/assets/64162d57-77db-43cd-a1e8-253e79a1a6bb" />
+<img width="75%" height="35%" alt="image" src="https://github.com/user-attachments/assets/64162d57-77db-43cd-a1e8-253e79a1a6bb" />
 
 ## User-Facing Use Cases
 Limited to use cases the actors (User / On-Site Admin) directly interact with in the RoamView application layer; backend service internals (Processing Service, Ingestion Service) excluded. See [this diagram](https://online.visual-paradigm.com/share.jsp?id=333938323731352d3132) for more details.
@@ -51,19 +51,19 @@ Limited to use cases the actors (User / On-Site Admin) directly interact with in
 | UC-OA04 | OA | Annotate Generated Mesh | On-Site Admin | — | — |
 
 ### UC-GU01: Live Walkthrough
-<img width="100%" height="60%" alt="image" src="https://github.com/user-attachments/assets/023a48d7-cc2f-490e-81d7-cbdc1dc3a76d" />
+<img width="75%" height="45%" alt="image" src="https://github.com/user-attachments/assets/023a48d7-cc2f-490e-81d7-cbdc1dc3a76d" />
 
 ### UC-GU03: Load publicly available meshes
-<img width="100%" height="70%" alt="image" src="https://github.com/user-attachments/assets/a9b8b399-bf4f-4829-8c35-92fa6a0a2d85" />
+<img width="75%" height="52.5%" alt="image" src="https://github.com/user-attachments/assets/a9b8b399-bf4f-4829-8c35-92fa6a0a2d85" />
 
 ### UC-GU04: Load authorized private Meshes
-<img width="100%" height="70%" alt="image" src="https://github.com/user-attachments/assets/409edcc5-6c93-43b0-902a-7b2d52e292bc" />
+<img width="75%" height="52.5%" alt="image" src="https://github.com/user-attachments/assets/409edcc5-6c93-43b0-902a-7b2d52e292bc" />
 
 ### UC-GU08: Send Video Recording
-<img width="100%" height="50%" alt="image" src="https://github.com/user-attachments/assets/2e965caf-fd74-4ed7-b857-b29269b17f47" />
+<img width="75%" height="37.5%" alt="image" src="https://github.com/user-attachments/assets/2e965caf-fd74-4ed7-b857-b29269b17f47" />
 
 ### UC-OA01: Schedule Inspections
-<img width="100%" height="60%" alt="image" src="https://github.com/user-attachments/assets/bf9e24b4-f07d-498d-b6b4-9753c93a60d0" />
+<img width="75%" height="45%" alt="image" src="https://github.com/user-attachments/assets/bf9e24b4-f07d-498d-b6b4-9753c93a60d0" />
 
 ### UC-OA03: Load Generated Meshes
-<img width="100%" height="84%" alt="image" src="https://github.com/user-attachments/assets/fc0ce82d-dc01-43ac-97fa-bef86d841eb1" />
+<img width="75%" height="63%" alt="image" src="https://github.com/user-attachments/assets/fc0ce82d-dc01-43ac-97fa-bef86d841eb1" />
