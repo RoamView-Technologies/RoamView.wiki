@@ -37,7 +37,7 @@ Limited to use cases the actors (User / On-Site Admin) directly interact with in
 
 | ID | Diagram | Use Case | Actor(s) | Relationship | Related ID |
 |---|---|---|---|---|---|
-| UC-GU01 | GU | Live Walkthrough | User, On-Site Admin | Include | UC-GU03 |
+| UC-GU01 | GU | Live Walkthrough | User, On-Site Admin | Include | UC-GU08 |
 | UC-GU02 | GU | Auth | User, On-Site Admin | — | — |
 | UC-GU03 | GU | Load publicly available Meshes | User, On-Site Admin | — | — |
 | UC-GU04 | GU | Load authorized private Meshes | User, On-Site Admin | Extend | UC-GU06 |
