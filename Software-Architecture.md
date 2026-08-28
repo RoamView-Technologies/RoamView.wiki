@@ -30,7 +30,7 @@ The most up to date version of the use case diagrams [can be viewed here](https:
 - On-Site Admins generate 1 mesh 
 
 ## User-Facing Use Cases
-Limited to use cases the actors (User / On-Site Admin) directly interact with in the RoamView application layer; backend service internals (Processing Service, Ingestion Service) excluded. Good base set for sequence diagrams and scenarios.
+Limited to use cases the actors (User / On-Site Admin) directly interact with in the RoamView application layer; backend service internals (Processing Service, Ingestion Service) excluded. See [this diagram](https://online.visual-paradigm.com/share.jsp?id=333938323731352d3132) for more details.
 
 **Diagrams:** GU = General User Operations &nbsp;|&nbsp; OA = On-Site Admin Operations
 **Actors:** User, On-Site Admin
@@ -51,3 +51,23 @@ Limited to use cases the actors (User / On-Site Admin) directly interact with in
 | UC-OA02 | OA | Auth | On-Site Admin | — | — |
 | UC-OA03 | OA | Load Generated Meshes | On-Site Admin | Include | UC-OA04 |
 | UC-OA04 | OA | Annotate Generated Mesh | On-Site Admin | — | — |
+
+### UC-GU01: Live Walkthrough
+<img width="100%" height="60%" alt="image" src="https://github.com/user-attachments/assets/023a48d7-cc2f-490e-81d7-cbdc1dc3a76d" />
+
+### UC-GU03: Load publicly available meshes
+<img width="100%" height="70%" alt="image" src="https://github.com/user-attachments/assets/a9b8b399-bf4f-4829-8c35-92fa6a0a2d85" />
+
+### UC-GU04: Load authorized private Meshes
+<img width="100%" height="70%" alt="image" src="https://github.com/user-attachments/assets/409edcc5-6c93-43b0-902a-7b2d52e292bc" />
+
+### UC-GU08: Send Video Recording
+<img width="100%" height="50%" alt="image" src="https://github.com/user-attachments/assets/2e965caf-fd74-4ed7-b857-b29269b17f47" />
+
+### UC-OA01: Schedule Inspections
+<img width="100%" height="60%" alt="image" src="https://github.com/user-attachments/assets/bf9e24b4-f07d-498d-b6b4-9753c93a60d0" />
+
+### UC-OA03: Load Generated Meshes
+<img width="100%" height="84%" alt="image" src="https://github.com/user-attachments/assets/fc0ce82d-dc01-43ac-97fa-bef86d841eb1" />
+
+
