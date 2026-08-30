@@ -16,15 +16,6 @@
 - **Safety:** fixed emergency stop on all teleop screens
 - **Accessibility:** high-contrast status badges, readable type at small sizes
 
-## 6.3 Design documentation (repository)
-
-| Platform | Docs |
-|----------|------|
-| Web | [docs/web-application/](https://github.com/Capstone-Performative-Entrepreneurs/RoamView/tree/main/docs/web-application) |
-| Mobile | [docs/mobile-application/](https://github.com/Capstone-Performative-Entrepreneurs/RoamView/tree/main/docs/mobile-application) |
-
-Includes feature lists, component/class/deployment diagrams, streaming specs, and platform constraints (mobile).
-
 ## Sub-pages
 
 - [Mockups](Mockups)
