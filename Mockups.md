@@ -3,19 +3,19 @@
 ## Web application
 
 ### Dashboard
-![Web dashboard](https://github.com/user-attachments/assets/024a57fd-e661-4a15-bc3c-1242b409a420)
+![Web dashboard](https://github.com/user-attachments/assets/fd3705cb-a748-4fb8-89e3-9038f0f56a3b)
 
 ### Live Walkthrough
-![Web live walkthrough](https://github.com/user-attachments/assets/7582533f-979c-4b1c-93b1-13eec4555d34)
+![Web live walkthrough](https://github.com/user-attachments/assets/5303af35-8f87-48bd-a0a1-963f517618ab)
 
 ### Browse Meshes
-![Web browse meshes](https://github.com/user-attachments/assets/a0c185e7-e065-4fd7-9b6b-0d8a521fe7be)
+![Web browse meshes](https://github.com/user-attachments/assets/10364c42-b14e-4f6c-a2f8-9da105887d1b)
 
 ### Mesh History
-![Web mesh history](https://github.com/user-attachments/assets/72de2937-be49-4760-9735-5bff7a183ace)
+![Web mesh history](https://github.com/user-attachments/assets/bf2eed34-05d4-43f1-9516-9e38657d0b16)
 
 ### Annotate / Report
-![Web annotate report](https://github.com/user-attachments/assets/6fd6e707-11f5-4b38-a0e4-5d7a3599ba13)
+![Web annotate report](https://github.com/user-attachments/assets/ecdc3d69-b808-4937-a14f-dc7b6d44a061)
 
 ---
 
@@ -31,7 +31,7 @@
 ![Mobile browse meshes](https://github.com/user-attachments/assets/76ec2fa9-dbf1-46b7-8b9c-82d00792bb46)
 
 ### Mesh History
-![Mobile mesh history](https://github.com/user-attachments/assets/2b5fdd09-9e8c-42b9-89fc-62cfa3f1d4c5)
+![Mobile mesh history](https://github.com/user-attachments/assets/07c8b82f-c29c-4605-a7cd-f9b75013d867)
 
 ### Report
 ![Mobile report](https://github.com/user-attachments/assets/38db420e-2a3d-4362-8599-0b8b8b43d17d)
