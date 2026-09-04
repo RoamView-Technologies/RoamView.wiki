@@ -3,7 +3,8 @@
 > Insert class diagram(s) — one for robot-side (ROS 2 nodes) and one for backend/web app, if they differ significantly.
 
 Backend / web domain model
-``mermaid
+
+```mermaid
 classDiagram
     direction TB
     class Organization {
