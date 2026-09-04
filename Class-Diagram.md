@@ -97,4 +97,6 @@ classDiagram
     Robot "1" --> "*" ScheduledInspection : target
     ScheduledInspection "1" --> "0..1" InspectionJob : creates
     InspectionJob "1" --> "0..1" Session : resultsIn
+    User ..> Role : role
+    Session ..> SessionMode : mode
 ```
