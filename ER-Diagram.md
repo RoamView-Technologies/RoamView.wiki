@@ -1,19 +1,26 @@
 # 5.6 ER Diagram
 
+
 ```mermaid
 erDiagram
     organizations ||--o{ users : has
     organizations ||--o{ sites : owns
     organizations ||--o{ robots : owns
+    sites ||--o| robots : assigned
     sites ||--o{ sessions : hosts
     robots ||--o{ sessions : performs
     users ||--o{ sessions : operates
-    sessions ||--o{ scans : contains
-    sessions ||--o{ assets : produces
-    sessions ||--o{ annotations : has
-    sessions ||--o{ measurements : has
+    sessions ||--o| meshes : produces
+    meshes |o--o| meshes : previous_version
+    meshes ||--o{ annotations : has
+    meshes ||--o{ measurements : has
+    users ||--o{ annotations : authors
+    users ||--o{ measurements : authors
     sessions ||--o| reports : generates
-    assets ||--o| tilesets : may_reference
+    sites ||--o{ scheduled_inspections : schedules
+    robots ||--o{ scheduled_inspections : target
+    scheduled_inspections ||--o| inspection_jobs : creates
+    inspection_jobs ||--o| sessions : results_in
     organizations {
         uuid id PK
         string name
@@ -53,37 +60,24 @@ erDiagram
         uuid operator_id FK
         string mode
         string status
+        string video_storage_key
         timestamp started_at
         timestamp ended_at
     }
-    scans {
+    meshes {
         uuid id PK
         uuid session_id FK
-        int sequence_number
-        geometry pose
-        timestamp captured_at
-    }
-    assets {
-        uuid id PK
-        uuid session_id FK
-        string kind
-        string storage_key
-        string content_type
-        bigint byte_size
-        string checksum_sha256
-        int lod_level
-    }
-    tilesets {
-        uuid id PK
-        uuid asset_id FK
-        string root_tileset_key
-        jsonb bounding_volume
-        float geometric_error
-        int max_lod_level
+        uuid previous_mesh_id FK
+        string visibility
+        int version
+        string object_storage_key
+        string tileset_key
+        string preview_key
+        timestamp created_at
     }
     annotations {
         uuid id PK
-        uuid session_id FK
+        uuid mesh_id FK
         uuid author_id FK
         geometry position
         string label
@@ -93,7 +87,7 @@ erDiagram
     }
     measurements {
         uuid id PK
-        uuid session_id FK
+        uuid mesh_id FK
         uuid author_id FK
         string type
         jsonb points
@@ -108,20 +102,22 @@ erDiagram
         string pdf_storage_key
         timestamp generated_at
     }
+    scheduled_inspections {
+        uuid id PK
+        uuid site_id FK
+        uuid robot_id FK
+        timestamp run_at
+        string status
+    }
+    inspection_jobs {
+        uuid id PK
+        uuid schedule_id FK
+        uuid session_id FK
+        string status
+    }
 ```
 ## 3D map storage
-3D maps are not stored as PostgreSQL BLOBs.
-Each session can produce mesh, 3D Tiles, video, and preview files. Postgres records those as `assets` rows (`kind` = mesh, tile, video, preview, or raw sensor data). `storage_key` points at the object in object storage. `tilesets` holds viewer metadata for a tile asset (`root_tileset_key`, bounding volume, LOD).
-The API never returns map bytes from the database. It resolves the key, issues a short-lived signed URL, and the client streams from object storage / CDN.
-Typical object keys:
-```
-org/{orgId}/site/{siteId}/session/{sessionId}/
-  mesh/
-  tiles/
-  video/
-  raw/
-  preview/
-```
+3D maps are not stored as PostgreSQL BLOBs. `meshes.object_storage_key` and `meshes.tileset_key` point at object storage. The same pattern applies to `sessions.video_storage_key` and `reports.pdf_storage_key`. The API returns a signed URL; the client streams bytes from object storage / CDN.
 
 ## Notes
 - PostgreSQL stores structured metadata. Large binaries (3D maps, video, tiles) are stored in object storage and referenced by key.
