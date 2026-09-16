@@ -1,7 +1,7 @@
 # 5.4 Software Architecture / System Overview
 
 ## High-Level Diagram
-<img width="75%" height="45%" alt="image" src="https://github.com/user-attachments/assets/1a12e95a-a0af-4340-add8-8911741f1846" />
+<img width="75%" height="50%" alt="image" src="https://github.com/user-attachments/assets/7eb96b63-8667-450b-a2c7-71c21ad2700c" />
 
 ## Components
 - **Robot Software:** runs onboard (ROS 2 nodes, SLAM, Nav2)
