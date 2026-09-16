@@ -17,7 +17,7 @@ See [External Libraries](External-Libraries) for the full list (ROS 2, Nav2, SLA
 The most up to date version of the use case diagrams [can be viewed here](https://online.visual-paradigm.com/share.jsp?id=333938323731352d3133). Please contact [@RealBJr](https://github.com/RealBJr) for editing access to this artifact.
 
 ## General User Operations (Dashboard)
-<img width="75%" height="33.75%" alt="image" src="https://github.com/user-attachments/assets/a3b2122c-bb40-4983-864b-21398c6d5a34" />
+<img width="75%" height="38%" alt="image" src="https://github.com/user-attachments/assets/1a27b56c-052e-4fa2-a27e-9074c6fe26a9" />
 
 ## On-Site Admin Operations
 <img width="75%" height="30%" alt="image" src="https://github.com/user-attachments/assets/cf264bbc-a01d-4afc-a1a9-f586cbc8891f" />
