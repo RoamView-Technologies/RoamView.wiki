@@ -20,7 +20,7 @@ The most up to date version of the use case diagrams [can be viewed here](https:
 <img width="75%" height="38%" alt="image" src="https://github.com/user-attachments/assets/1a27b56c-052e-4fa2-a27e-9074c6fe26a9" />
 
 ## On-Site Admin Operations
-<img width="75%" height="30%" alt="image" src="https://github.com/user-attachments/assets/cf264bbc-a01d-4afc-a1a9-f586cbc8891f" />
+<img width="75%" height="33.5%" alt="image" src="https://github.com/user-attachments/assets/0c668828-ef9a-4d8e-b7d4-6a3eb3beaf2a" />
 
 ## Non-Functional Requirements and Deployable Architecture
 
