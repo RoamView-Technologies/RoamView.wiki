@@ -22,6 +22,10 @@ The most up to date version of the use case diagrams [can be viewed here](https:
 ## On-Site Admin Operations
 <img width="75%" height="33.5%" alt="image" src="https://github.com/user-attachments/assets/0c668828-ef9a-4d8e-b7d4-6a3eb3beaf2a" />
 
+## Admin
+<img width="75%" height="35%" alt="image" src="https://github.com/user-attachments/assets/2a2f384a-730b-4598-91ca-216bcad7c63b" />
+
+
 ## Non-Functional Requirements and Deployable Architecture
 
 ### Ingestion Part
