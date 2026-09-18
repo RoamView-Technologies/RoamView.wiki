@@ -32,7 +32,7 @@ The most up to date version of the use case diagrams [can be viewed here](https:
 Limited to use cases the actors (User / On-Site Admin) directly interact with in the RoamView application layer; backend service internals (Processing Service, Ingestion Service) excluded. See [this diagram](https://online.visual-paradigm.com/share.jsp?id=333938323731352d3132) for more details. Specific requirement details are available in the [**Software Specification section**](https://github.com/Capstone-Performative-Entrepreneurs/RoamView/wiki/Software-Specification).
 
 **Diagrams:** GU = General User Operations &nbsp;|&nbsp; OA = On-Site Admin Operations
-**Actors:** User, On-Site Admin
+**Actors:** User, On-Site Admin, Admin
 
 | ID | Diagram | Use Case | Actor(s) | Relationship | Related ID | Related Specification ID |
 |---|---|---|---|---|---|---|
