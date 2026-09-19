@@ -16,14 +16,14 @@
 | UC-OA02 | OA | Auth | On-Site Admin | — | — | — | — |
 | UC-OA03 | OA | Load Generated Meshes | On-Site Admin | Include | UC-OA04 | — |
 
-# SP-GU01 - Live Walkthrough Responsivity
+# SP-GU01 - Live Walkthrough Responsivity and Latency
 **Date last modified: Sept 19, 2026**
 
 | | | |
 |---|---|---|
-| **Card** | **Requirement(s)** | - Commands responsiveness are properly bound to the robot and the robot move appropriately within <br> |
-| | **Specification** | The web client shall begin rendering the first 3D tile of a selected tour within 3 seconds of tour selection, measured on a 10 Mbps connection |
-| **Conversation (details)** | **Derivation** | UX research suggests users abandon a load after ~3s of blank/spinner state; Cesium 3D Tiles supports progressive/streamed loading, so "first tile visible" is used instead of "fully loaded" as the meaningful threshold |
-| | **Conditions / assumptions** | Tour has already been processed and published (tiles exist in storage); client has a stable connection ≥10 Mbps; cold cache (no CDN/browser cache warm-up) |
-| **Confirmation** | **Quantity / units / precision** | Latency: seconds (s)<br>Precision: 0.1 s |
-| | **Verification** | Test: From the landing page, select a published tour and start a stopwatch/browser performance timer on click; stop on first tile render (captured via browser dev tools Network/Performance tab). Repeat 10x on throttled 10 Mbps connection (Chrome DevTools network throttling) and confirm average and worst-case are under 3s. |
+| **Card** | **Requirement(s)** | User should send decelerating command within `result formula for calculating braking seconds with X, Y and Z before the robot hits the wall` seconds when approaching a wall at top speed of X m/s to come to a complete stop (v = 0 m/s) before hitting the wall. |
+| | **Specification** | The robot must register the command within `result of formula for calculating the time for the robot to register command with X, Y and Z` ms. |
+| **Conversation (details)** | **Derivation** | `formula for calculating the time for registry with X, Y and Z` |
+| | **Conditions / assumptions** | Indoor tour;<br>Flat ground;<br>Robot Top Speed **X**;<br>Robot Acceleration **Y**;<br>Hand-eye reaction **Z**;<br>Network Speed **R**|
+| **Confirmation** | **Quantity / units / precision** | Robot Top Speed: m/s, Precision: ±**X'** m/s;<br>Robot Acceleration: m/s^2, Precision ±**Y'** m/s²;<br>Hand-eye reaction: ms, Precision: ±**Z'** ms;<br>Network Speed: Mbps, Precision: ±**R'** Mbps|
+| | **Verification** | Test: After starting a mock tour view, send request to IOT gateway and in the Dev Tools, send a command and assert that its response came within `result of formula for calculating the time for the robot to register command with X, Y and Z`|
