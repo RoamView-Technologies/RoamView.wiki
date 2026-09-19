@@ -1,7 +1,7 @@
 # Use Cases
 | ID | Diagram | Use Case | Actor(s) | Relationship | Related ID | Related Specification ID |
 |---|---|---|---|---|---|---|
-| UC-GU01 | GU | Live Walkthrough | User, On-Site Admin, Admins | Include | UC-GU08 | — |
+| UC-GU01 | GU | Live Walkthrough | User, On-Site Admin, Admins | Include | UC-GU08 | SP-GU01 |
 | UC-GU02 | GU | Auth | User, On-Site Admin, Admins | — | — | — |
 | UC-GU03 | GU | Load publicly available Meshes | User, On-Site Admin, Admins | — | — | — |
 | UC-GU04 | GU | Load authorized private Meshes | User, On-Site Admin, Admins | Extend | UC-GU06 | — |
