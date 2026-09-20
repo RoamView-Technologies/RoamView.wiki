@@ -16,7 +16,7 @@
 | UC-OA02 | OA | Auth | On-Site Admin | — | — | — | — |
 | UC-OA03 | OA | Load Generated Meshes | On-Site Admin | Include | UC-OA04 | — |
 
-# <u>SP-GU01.01</u> - Live Walkthrough Latency
+# <u>SP-GU01.01</u> - Live Walkthrough Latency (performance)
 **Date last modified: Sept 19, 2026**
 
 | | | |
@@ -28,7 +28,7 @@
 | **Confirmation** | **Quantity / units / precision** | Robot Top Speed: m/s, Precision: ±**X'** m/s;<br>Robot Acceleration: m/s², Precision ±**Y'** m/s²;<br>Hand-eye reaction: ms, Precision: ±**Z'** ms;<br>Network Speed: Mbps, Precision: ±**R'** Mbps|
 | | **Verification** | Test: After starting a mock tour view, send request to IOT gateway and in the Dev Tools, send a command and assert that its response came within `result of formula for calculating the time for the robot to register command with X, Y and Z`|
 
-# <u>SP-GU01.02</u> - Live Walkthrough Robot Access Security
+# <u>SP-GU01.02</u> - Live Walkthrough Robot Authorization (security)
 **Date last modified: Sept 19, 2026**
 
 | | | |
