@@ -1,7 +1,7 @@
 # Use Cases
 | ID | Diagram | Use Case | Actor(s) | Relationship | Related ID | Related Specification ID(s) |
 |---|---|---|---|---|---|---|
-| UC-GU01 | GU | Live Walkthrough | User, On-Site Admin, Admins | Include | UC-GU08 | **SP-GU01.01**,<br>**SP-GU01.02** |
+| UC-GU01 | GU | Live Walkthrough | User, On-Site Admin, Admins | Include | UC-GU08 | **SP-GU01.01**,<br>**SP-GU01.02**,<br>**SP-GU01.03** |
 | UC-GU02 | GU | Auth | User, On-Site Admin, Admins | — | — | — |
 | UC-GU03 | GU | Load publicly available Meshes | User, On-Site Admin, Admins | — | — | — |
 | UC-GU04 | GU | Load authorized private Meshes | User, On-Site Admin, Admins | Extend | UC-GU06 | — |
@@ -37,5 +37,17 @@
 | | **Specification** | The system shall reject 100% of control commands whose session token is absent, malformed, expired, revoked, or tampered with, and shall not forward any rejected command to the robot. |
 | **Conversation (details)** | **Derivation** | `0 accepted requests from illegitimate, and non authorized sessions → 0% accepted invalid requests → 100% - 0% accepted requests = 100% rejected invalid requests` |
 | | **Conditions / assumptions** | Attacker is on same network;<br>Attacker has no physical access to robot;<br>Network encrypts packets through TLS<br>Adaptive CPA (i.e: attacker knows encryption algorithm, but doesn't have access to secret key)|
+| **Confirmation** | **Quantity / units / precision** | Rejection rate: % over 50 forged or expired requests, Precision: ±1%|
+| | **Verification** | Test: After starting a mock tour view, send 10 commands in each category: no token, malformed token, expired token, revoked token (from a session that has released control), and a valid token with one altered byte. Confirm every response is a rejection and the API gateway as well as the IOT Gateway logs shows none reached the robot. Also send 10 valid commands and confirm they are accepted.|
+
+# <u>SP-GU01.03</u> - Live Walkthrough Control Lease (security)
+**Date last modified: Sept 19, 2026**
+
+| | | |
+|---|---|---|
+| **Card** | **Requirement(s)** | Control is released when the holder is inactive for T_idle s, or has held it for T_max s regardless of activity.|
+| | **Specification** | The system shall release control after 300 s without a valid control command, and after [X] s total regardless of activity, and shall reject 100% of control commands from non-controlling sessions. |
+| **Conversation (details)** | **Derivation** | `0 accepted requests from illegitimate, and non authorized sessions → 0% accepted invalid requests → 100% - 0% accepted requests = 100% rejected invalid requests` |
+| | **Conditions / assumptions** | |
 | **Confirmation** | **Quantity / units / precision** | Rejection rate: % over 50 forged or expired requests, Precision: ±0.01%;<br>Inactivity time: mins, Precision ±0.01 min;<br>Requests Per Seconds: rps, Precision ±1|
 | | **Verification** | Test: After starting a mock tour view, send 10 commands in each category: no token, malformed token, expired token, revoked token (from a session that has released control), and a valid token with one altered byte. Confirm every response is a rejection and the API gateway as well as the IOT Gateway logs shows none reached the robot. Also send 10 valid commands and confirm they are accepted.|
