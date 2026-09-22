@@ -5,13 +5,11 @@
 | UC-GU02 | GU | Auth | User, On-Site Admin, Admins | — | — | **SP-GU02.01**,<br>**SP-GU02.02** |
 | UC-GU03 | GU | Load publicly available Meshes | User, On-Site Admin, Admins | — | — | **SP-GU03-GU04.01**,<br>**SP-GU03-GU04.01.02** |
 | UC-GU04 | GU | Load authorized private Meshes | User, On-Site Admin, Admins | Extend | UC-GU06 | **SP-GU03-GU04.01**,<br>**SP-GU03-GU04.01.02** |
-| UC-GU05 | GU | Load mesh scans history | User, On-Site Admin, Admins | Extend | UC-GU07 | **SP-GU05.01** |
-| UC-GU06 | GU | Compare mesh version | User, On-Site Admin, Admins | — | — | **SP-GU06.01** |
-| UC-GU07 | GU | Send Video Stream | Robot | — | — | **SP-GU07.01** |
-| UC-GU08 | GU | Send Video Recording | Robot | — | — | **SP-GU08.01** |
-| UC-GU09 | GU | Compare mesh version | Robot | — | — | **SP-GU09.01** |
-| UC-GU10 | GU | Send 3D mesh | Robot | — | — | **SP-GU10.01** |
-| UC-GU11 | GU | Annotate Generated Mesh | User, On-Site Admin, Admins | Extend | UC-GU03, UC-GU04 | **SP-GU11.01** |
+| UC-GU05 | GU | Load mesh scans history | User, On-Site Admin, Admins | Extend | UC-GU07 | **SP-GU05.01**,<br>**SP-GU05.02**,<br>**SP-GU05.03** |
+| UC-GU06 | GU | Compare mesh version | User, On-Site Admin, Admins | — | — | **SP-GU06.01**,<br>**SP-GU06.02** |
+| UC-GU07 | GU | Send Video Stream | Robot | — | — | **SP-GU07.01**,<br>**SP-GU07.02** |
+| UC-GU08 | GU | Send Video Recording | Robot | — | — | **SP-GU08.01**,<br>**SP-GU08.02** |
+| UC-GU09 | GU | Annotate Generated Mesh | User, On-Site Admin, Admins | Extend | UC-GU03, UC-GU04 | **SP-GU09.01** |
 | UC-OA01 | OA | Schedule Inspections | On-Site Admin | Include | UC-OA02 | **SP-OA01.01** |
 | UC-OA02 | OA | Auth | On-Site Admin | On-Site Admin | — | — | **SP-OA02.01** |
 | UC-OA03 | OA | Load Generated Meshes | On-Site Admin | Include | UC-OA04 | **SP-OA03.01** |
@@ -112,8 +110,116 @@
 | **Confirmation** | **Quantity / units / precision** | ... |
 | | **Verification** | ... |
 
-# <u>SP-GU05.01</u> - Load Mesh History Load Speed (Usability)
+# <u>SP-GU05.01</u> - Mesh History Loading Speed (Usability)
 **Date last modified: Sept 20, 2026**
+
+| | | |
+|---|---|---|
+| **Card** | **Requirement(s)** | ... |
+| | **Specification** | ... |
+| **Conversation (details)** | **Derivation** | ... |
+| | **Conditions / assumptions** | ... |
+| **Confirmation** | **Quantity / units / precision** | ... |
+| | **Verification** | ... |
+
+# <u>SP-GU05.02</u> - Mesh History Reloading Speed (Usability)
+**Date last modified: Sept 22, 2026**
+
+| | | |
+|---|---|---|
+| **Card** | **Requirement(s)** | ... |
+| | **Specification** | ... |
+| **Conversation (details)** | **Derivation** | ... |
+| | **Conditions / assumptions** | ... |
+| **Confirmation** | **Quantity / units / precision** | ... |
+| | **Verification** | ... |
+
+# <u>SP-GU05.03</u> - Mesh History Storing Limitation (Capacity)
+**Date last modified: Sept 22, 2026**
+
+| | | |
+|---|---|---|
+| **Card** | **Requirement(s)** | ... |
+| | **Specification** | ... |
+| **Conversation (details)** | **Derivation** | ... |
+| | **Conditions / assumptions** | ... |
+| **Confirmation** | **Quantity / units / precision** | ... |
+| | **Verification** | ... |
+
+# <u>SP-GU06.01</u> - Compare Mesh Version Loading Speed (Usability)
+**Date last modified: Sept 22, 2026**
+
+| | | |
+|---|---|---|
+| **Card** | **Requirement(s)** | ... |
+| | **Specification** | ... |
+| **Conversation (details)** | **Derivation** | ... |
+| | **Conditions / assumptions** | ... |
+| **Confirmation** | **Quantity / units / precision** | ... |
+| | **Verification** | ... |
+
+# <u>SP-GU06.02</u> - Compare Mesh Version Reloading Speed (Usability)
+**Date last modified: Sept 22, 2026**
+
+| | | |
+|---|---|---|
+| **Card** | **Requirement(s)** | ... |
+| | **Specification** | ... |
+| **Conversation (details)** | **Derivation** | ... |
+| | **Conditions / assumptions** | ... |
+| **Confirmation** | **Quantity / units / precision** | ... |
+| | **Verification** | ... |
+
+# <u>SP-GU07.01</u> - Send Video Stream Latency (Performance)
+**Date last modified: Sept 22, 2026**
+
+| | | |
+|---|---|---|
+| **Card** | **Requirement(s)** | ... |
+| | **Specification** | ... |
+| **Conversation (details)** | **Derivation** | ... |
+| | **Conditions / assumptions** | ... |
+| **Confirmation** | **Quantity / units / precision** | ... |
+| | **Verification** | ... |
+
+# <u>SP-GU07.02</u> - Send Video Stream Bit Rate (Performance)
+**Date last modified: Sept 22, 2026**
+
+| | | |
+|---|---|---|
+| **Card** | **Requirement(s)** | ... |
+| | **Specification** | ... |
+| **Conversation (details)** | **Derivation** | ... |
+| | **Conditions / assumptions** | ... |
+| **Confirmation** | **Quantity / units / precision** | ... |
+| | **Verification** | ... |
+
+# <u>SP-GU08.01</u> - Save Video Recording (Capacity)
+**Date last modified: Sept 22, 2026**
+
+| | | |
+|---|---|---|
+| **Card** | **Requirement(s)** | ... |
+| | **Specification** | ... |
+| **Conversation (details)** | **Derivation** | ... |
+| | **Conditions / assumptions** | ... |
+| **Confirmation** | **Quantity / units / precision** | ... |
+| | **Verification** | ... |
+
+# <u>SP-GU08.02</u> - Save Video Recording Job Max Time (Usability)
+**Date last modified: Sept 22, 2026**
+
+| | | |
+|---|---|---|
+| **Card** | **Requirement(s)** | ... |
+| | **Specification** | ... |
+| **Conversation (details)** | **Derivation** | ... |
+| | **Conditions / assumptions** | ... |
+| **Confirmation** | **Quantity / units / precision** | ... |
+| | **Verification** | ... |
+
+# <u>SP-GU09.01</u> - Annotate Generated Mesh Latency (Performance)
+**Date last modified: Sept 22, 2026**
 
 | | | |
 |---|---|---|
