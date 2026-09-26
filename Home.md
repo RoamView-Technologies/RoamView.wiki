@@ -12,7 +12,7 @@
   - [Component Specification](Component-Specification)
   - [Communication System](Communication-System)
   - [Software Architecture](Software-Architecture)
-  - [Software Specification](Software-Specification)
+  - [Software Requirement Specification](Software-Requirement-Specification)
   - [External Libraries](External-Libraries)
 - **6. UI Design**
   - [Overview](User-Interface-Design)

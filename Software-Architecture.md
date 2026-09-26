@@ -22,35 +22,34 @@ The most up to date version of the use case diagrams [can be viewed here](https:
 ## On-Site Admin Operations
 <img width="75%" height="33.5%" alt="image" src="https://github.com/user-attachments/assets/0c668828-ef9a-4d8e-b7d4-6a3eb3beaf2a" />
 
-## Admin Operations
+## System Admin Operations
 <img width="75%" height="35%" alt="image" src="https://github.com/user-attachments/assets/2a2f384a-730b-4598-91ca-216bcad7c63b" />
-
-## Non-Functional Requirements and Deployable Architecture
-<img width="75%" height="35%" alt="image" src="https://github.com/user-attachments/assets/64162d57-77db-43cd-a1e8-253e79a1a6bb" />
 
 ## Critical Use Cases
 Limited to use cases the actors (User / On-Site Admin) directly interact with in the RoamView application layer; backend service internals (Processing Service, Ingestion Service) excluded. See [this diagram](https://online.visual-paradigm.com/share.jsp?id=333938323731352d3132) for more details. Specific requirement details are available in the [**Software Specification section**](https://github.com/Capstone-Performative-Entrepreneurs/RoamView/wiki/Software-Specification).
 
-**Diagrams:** GU = General User Operations &nbsp;|&nbsp; OA = On-Site Admin Operations
-**Actors:** User, On-Site Admin, Admin
+**Diagrams:** GU = General User Operations &nbsp;|&nbsp; OA = On-Site Admin Operations &nbsp;|&nbsp; SA = System Admin<br>
+**Actors:** User, On-Site Admin, Admin(System Admin)
 
-| ID | Diagram | Use Case | Actor(s) | Relationship | Related ID | Related Specification ID |
-|---|---|---|---|---|---|---|
-| UC-GU01 | GU | Live Walkthrough | User, On-Site Admin, Admins | Include | UC-GU08 | — |
-| UC-GU02 | GU | Auth | User, On-Site Admin, Admins | — | — | — |
-| UC-GU03 | GU | Load publicly available Meshes | User, On-Site Admin, Admins | — | — | — |
-| UC-GU04 | GU | Load authorized private Meshes | User, On-Site Admin, Admins | Extend | UC-GU06 | — |
-| UC-GU05 | GU | Load mesh scans history | User, On-Site Admin, Admins | Extend | UC-GU07 | — |
-| UC-GU06 | GU | Compare mesh version | User, On-Site Admin, Admins | — | — | — |
-| UC-GU07 | GU | Send Video Stream | Robot | — | — | — |
-| UC-GU08 | GU | Send Video Recording | Robot | — | — | — |
-| UC-GU09 | GU | Compare mesh version | Robot | — | — | — |
-| UC-GU10 | GU | Send 3D mesh | Robot | — | — | — |
-| UC-GU11 | GU | Annotate Generated Mesh | User, On-Site Admin, Admins | Extend | UC-GU03, UC-GU04 | — |
-| UC-OA01 | OA | Schedule Inspections | On-Site Admin | Include | UC-OA02 | — |
-| UC-OA02 | OA | Auth | On-Site Admin | — | — | — | — |
-| UC-OA03 | OA | Load Generated Meshes | On-Site Admin | Include | UC-OA04 | — |
-
+| ID      | Diagram | Use Case                       | Actor(s)                           | Relationship | Related Use Case(s) | Related Card(s) |
+| ------- | ------- | ------------------------------ | ---------------------------------- | ------------ | ------------------- | --------------- |
+| UC-GU01 | GU      | Live Walkthrough               | User, On-Site Admin, System Admins | Include      | UC-GU08             | —               |
+| UC-GU02 | GU      | Auth                           | User, On-Site Admin, System Admins | —            | —                   | —               |
+| UC-GU03 | GU      | Load publicly available Meshes | User, On-Site Admin, System Admins | —            | —                   | —               |
+| UC-GU04 | GU      | Load authorized private Meshes | User, On-Site Admin, System Admins | Extend       | UC-GU06             | —               |
+| UC-GU05 | GU      | Load mesh scans history        | User, On-Site Admin, System Admins | Extend       | UC-GU07             | —               |
+| UC-GU06 | GU      | Compare mesh version           | User, On-Site Admin, System Admins | —            | —                   | —               |
+| UC-GU07 | GU      | Send Video Stream              | Robot                              | —            | —                   | —               |
+| UC-GU08 | GU      | Send Video Recording           | Robot                              | —            | —                   | —               |
+| UC-GU09 | GU      | Compare mesh version           | Robot                              | —            | —                   | —               |
+| UC-GU10 | GU      | Send 3D mesh                   | Robot                              | —            | —                   | —               |
+| UC-GU11 | GU      | Annotate Generated Mesh        | User, On-Site Admin, System Admins | Extend       | UC-GU03, UC-GU04    | —               |
+| UC-OA01 | OA      | Schedule Inspections           | On-Site Admin                      | Include      | UC-OA02             | —               |
+| UC-OA02 | OA      | Auth                           | On-Site Admin                      | —            | —                   | —               |
+| UC-OA03 | OA      | Load Generated Meshes          | On-Site Admin                      | Include      | UC-OA04             | —               |
+| UC-SA01 | SA      | Load Stats and Historical Data | System Admins                      | —            | —                   | —               |
+| UC-SA02 | SA      | Privatize Meshes               | System Admins                      | —            | —                   | —               |
+| UC-SA03 | SA      | Load Stats and Historical Data | Manage Accounts                    | —            | —                   | —               |
 ### Implementation Details
 #### UC-GU01: Live Walkthrough
 <img width="75%" height="45%" alt="image" src="https://github.com/user-attachments/assets/023a48d7-cc2f-490e-81d7-cbdc1dc3a76d" />
@@ -168,6 +167,90 @@ classDiagram
     User ..> Role : role
     Session ..> SessionMode : mode
 ```
+## Domain Model
+```mermaid
+classDiagram
+    direction TB
+
+    class Organization {
+        name
+    }
+    class User {
+        email
+        role
+    }
+    class Site {
+        name
+        address
+    }
+    class Robot {
+        serialNumber
+        status
+    }
+    class Session {
+        mode
+        status
+        startedAt
+        endedAt
+    }
+    class Mesh {
+        <<3D Map>>
+        visibility
+        version
+        objectStorageKey
+    }
+    class Annotation {
+        label
+        severity
+        position
+    }
+    class Measurement {
+        type
+        valueMeters
+    }
+    class InspectionReport {
+        title
+        generatedAt
+    }
+    class ScheduledInspection {
+        runAt
+        status
+    }
+    class InspectionJob {
+        status
+    }
+
+    Organization "1" --> "*" User : employs
+    Organization "1" --> "*" Site : owns
+    Organization "1" --> "*" Robot : owns
+    User "1" --> "0..*" Session : operates
+    Site "1" --> "*" Session : hosts
+    Site "1" --> "0..1" Robot : assigned
+    Robot "1" --> "*" Session : performs
+    Session "1" --> "0..1" Mesh : produces
+    Mesh "0..1" --> "0..1" Mesh : previousVersion
+    Mesh "1" --> "*" Annotation : has
+    Mesh "1" --> "*" Measurement : has
+    User "1" --> "*" Annotation : authors
+    User "1" --> "*" Measurement : authors
+    Session "1" --> "0..1" InspectionReport : generates
+    Site "1" --> "*" ScheduledInspection : schedules
+    Robot "1" --> "*" ScheduledInspection : target
+    ScheduledInspection "1" --> "0..1" InspectionJob : creates
+    InspectionJob "1" --> "0..1" Session : resultsIn
+```
+
+### Core entities
+
+**Organization** — Tenant that owns users, sites, and robots.
+**User** — Signs in to RoamView. Role is User or On-Site Admin.
+**Site** — Physical location. At most one robot is assigned to a site.
+**Robot** — On-site unit. Runs an autonomous inspection or a live walkthrough.
+**Session** — One walkthrough. Mode is autonomous or live walkthrough. Status moves from recording through processing to ready.
+**Mesh** — 3D map from a session. Public or private. `previousVersion` links maps for compare-mesh-version. File bytes are in object storage; this entity holds the key.
+**Annotation / Measurement** — Pins and distances on a generated mesh.
+**Inspection report** — Summary of a session. PDF is in object storage.
+**Scheduled inspection / Inspection job** — On-site admin books a run; that creates a job; the robot is notified; a completed job becomes a session.
 
 ## ER-Diagram
 ```mermaid
@@ -295,10 +378,10 @@ erDiagram
 ### Notation
 Crow’s-foot marks show how many rows participate in a relationship.
 
-| Symbol | Meaning |
-|--------|---------|
-| `\|\|` | Exactly one (required) |
-| `○\|` | Zero or one (optional) |
-| `○<` | Zero or more (optional many) |
+| Symbol | Meaning                      |
+| ------ | ---------------------------- |
+| `\|\|` | Exactly one (required)       |
+| `○\|`  | Zero or one (optional)       |
+| `○<`   | Zero or more (optional many) |
 
 **PK** is the primary key (unique id of a row). **FK** is a foreign key (points at another table’s PK).
