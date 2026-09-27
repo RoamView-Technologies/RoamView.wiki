@@ -38,3 +38,28 @@
 
 ### Settings
 ![Mobile settings](https://github.com/user-attachments/assets/fc287852-74e4-47a6-a7a3-01c3cf1e401e)
+
+---
+
+## Landing Page — Browse Tours (Design Explorations)
+Public entry point for Remote Viewers browsing public meshes without signing in (UC-GU03).
+Four design directions, each showing landing, loading, empty, tour preview and opening-the-viewer states.
+
+### A · Blueprint (minimal / technical — matches the existing app)
+<img width="814" height="900" alt="image" src="https://github.com/user-attachments/assets/fe4747a0-852c-4fd3-b3dd-bbd7e949a8d1" />
+<img width="1262" height="872" alt="image" src="https://github.com/user-attachments/assets/99773db2-dea4-4c8d-859a-abe4d4e83488" />
+
+
+### B · Field Trip (playful / consumer)
+<img width="1227" height="900" alt="image" src="https://github.com/user-attachments/assets/d80a3ab8-d760-41e0-8db2-3cee097d16d3" />
+<img width="575" height="702" alt="image" src="https://github.com/user-attachments/assets/99d9812a-8ed2-43da-b9e4-ec4d25174389" />
+
+
+### C · Ledger (data-dense / dashboard)
+<img width="834" height="703" alt="image" src="https://github.com/user-attachments/assets/53cdb120-d9b0-4e23-819f-d096f765e57c" />
+<img width="1224" height="888" alt="image" src="https://github.com/user-attachments/assets/5737b63e-2f70-44e9-a462-5732ea45da81" />
+
+
+### D · Theatre (immersive / media-forward)
+<img width="554" height="698" alt="image" src="https://github.com/user-attachments/assets/d60bc0a2-6266-4995-8869-cf12e09afca3" />
+<img width="930" height="697" alt="image" src="https://github.com/user-attachments/assets/69b2aba5-eeff-41b7-bc85-8118be20a0a8" />
