@@ -821,25 +821,3 @@ The metadata database is small at every scenario. One managed PostgreSQL instanc
 | Data to upload per autonomous inspection (raw + video) | ~3.2 GB |
 | Upload time at 20 Mbps effective Wi-Fi uplink | ~21 min (an input for SP-GU08.02, "Save Video Recording Job Max Time") |
 | Local storage needed | 64 GB microSD/NVMe minus ~16 GB OS/ROS → buffer for **~15 inspections** if Wi-Fi is down. Local copies are deleted after the upload is confirmed (`status = AVAILABLE`) |
-
-### Appendix: estimation script
-```python
-# capacity.py — sizes in MB (1 GB = 1000 MB)
-AUTO_S, LIVE_S = 30*60, 360
-frames = AUTO_S * 0.5                       # keyframes
-auto = {"raw_rgb": frames*2.5, "raw_depth": frames*0.3, "raw_bag": AUTO_S*0.05,
-        "slam_map": 1, "video": AUTO_S*2.5/8, "intermediate": 1000,
-        "mesh": 150, "tiles": 150*4/3, "preview": 0.5, "report": 5}
-live = {"raw_bag": LIVE_S*0.05, "video": LIVE_S*2.5/8}
-RET = {"raw_rgb":365,"raw_depth":365,"raw_bag":365,"slam_map":365,"video":90,
-       "intermediate":7,"mesh":365,"tiles":365,"preview":365,"report":365}
-RAW, HOT_RAW = {"raw_rgb","raw_depth","raw_bag"}, 30
-for name,(sites,a_w,l_w) in {"A":(1,2,3),"B":(10,1,5),"C":(100,3,10)}.items():
-    a_d, l_d = sites*a_w/7, sites*l_w/7
-    hot = cold = 0
-    for k in RET:
-        rate = a_d*auto.get(k,0) + l_d*live.get(k,0)          # MB/day
-        if k in RAW: hot += rate*HOT_RAW; cold += rate*(RET[k]-HOT_RAW)
-        else:        hot += rate*RET[k]
-    print(name, f"hot={hot/1e3:,.0f} GB cold={cold/1e3:,.0f} GB total={(hot+cold)/1e3:,.0f} GB")
-```
