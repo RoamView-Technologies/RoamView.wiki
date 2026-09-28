@@ -51,14 +51,14 @@
 **Date last modified:** Sept 27, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify that control is released after 180 s of inactivity or after 360 s total, regardless of activity. |
+|  | **Setup and tools** | Lease-management service, two test sessions, mock robot, automated command sender and timestamped server logs. |
+| **Procedure** | **Steps** | 1. Acquire control and record the acquisition time.<br>2. Send one valid command, record its acceptance time, then send nothing further. Record the actual release time.<br>3. Confirm the previous holder cannot send commands after release and another session can acquire control.<br>4. Acquire a new lease and send valid commands every 30 s. Record when control is released relative to acquisition.<br>5. Repeat both cases three times.<br>6. In a separate idle test, send an invalid command and confirm it does not reset the inactivity timer. |
+| **Confirmation** | **Quantity / units / precision** | Idle duration = release time − last valid-command time, in s. Total lease duration = release time − acquisition time, in s. Record server timer resolution. |
+|  | **Pass/fail criteria** | Control is released at the 180 s idle and 360 s total boundaries within the agreed timing tolerance. Commands from the former holder are rejected afterward. Timing tolerance remains **TBD**. |
+| **Feasibility** | **Risks / required clarification** | Clarify whether the card’s ±30 s refers to measurement precision or acceptable timing variation. Checking only after 300 s does not verify release at the 180 s boundary. |
+|  | **Intermediate / integrated test** | Verify timer logic using a controlled clock, then execute the real-duration tests with the service. Repeat expiry and command rejection checks with the integrated robot. |
 
 # SP-4.1.4 — Live Walkthrough Requests Limitation
 
