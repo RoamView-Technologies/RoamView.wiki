@@ -92,18 +92,20 @@
 
 # SP-4.1.6 — IoT Gateway Video Relay Capacity
 
+# SP-4.1.6 — IoT Gateway Video Relay Capacity
+
 **Test ID:** VT-4.1.6  
-**Date last modified:** Sept 27, 2026
+**Date last modified:** Sept 28, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify video relay throughput, buffer usage, frame preservation and gateway-added delay. |
+|  | **Setup and tools** | IoT Gateway connected to a repeatable encoded video source and Streaming Service. Use frame IDs/timestamps, network byte counters, buffer instrumentation and resource monitoring. Configure the agreed codec, resolution, frame rate and bitrate. |
+| **Procedure** | **Steps** | 1. Record source and gateway settings.<br>2. Stream a representative motion sequence for 360 s, corresponding to the maximum control-lease duration.<br>3. Measure ingress and egress separately in 1 s intervals.<br>4. Record maximum queued frames and buffer bytes.<br>5. Match incoming and outgoing frames after allowing the pipeline to drain.<br>6. Calculate gateway-added delay and verify that the gateway is configured for pass-through operation. |
+| **Confirmation** | **Quantity / units / precision** | Throughput = 8 × byte-count change ÷ elapsed seconds ÷ 1,000,000, in Mbps. Buffer memory: MB, where 1 MB = 1,000,000 bytes. Buffered/dropped frames: integer counts. Delay: ms. Record counter and timer resolution. |
+|  | **Pass/fail criteria** | Zero dropped frames; buffer depth ≤2 frames; buffer memory ≤M_gw; available ingress and egress capacity each meets BW_gw; added delay stays within its allocated budget. M_gw, BW_gw and the delay budget remain **TBD**. |
+| **Feasibility** | **Risks / required clarification** | Clarify whether BW_gw is specified per direction or as combined traffic. Total process RAM does not measure video-buffer RAM. Variable bitrate and keyframes may produce peaks hidden by average measurements. |
+|  | **Intermediate / integrated test** | Replay encoded footage without the robot. Repeat with the onboard encoder, intended gateway hardware and representative network. |
 
 # SP-4.1.7 — Streaming Service Transcoding Capacity
 
