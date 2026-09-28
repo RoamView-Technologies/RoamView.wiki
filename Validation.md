@@ -15,18 +15,20 @@
 | SP-4.1.8 | VT-4.1.8 | API Gateway Relay Capacity |
 | SP-4.1.9 | VT-4.1.9 | RoamView App Playback Capacity |
 
-<h1 data-pm-slice="1 3 []"><span>SP-4.1.1 — Live Walkthrough Latency</span></h1><p><strong><span>Test ID:</span></strong><span> VT-4.1.1</span><br><strong><span>Date last modified:</span></strong><span> Sept 27, 2026</span></p>
-Section | Field | Description
--- | -- | --
-Test definition | Objective | Measure the time between sending a control command from the App and registration of that command at the robot-side receiver.
-  | Setup and tools | Running App, API Gateway, IoT Gateway and robot-side receiver or mock. Use an automated command sender, unique command IDs and timestamped logs. Configure the network conditions specified in SP-4.1.1.
-Procedure | Steps | 1. Establish an authorized session and start a mock tour.2. Record the network configuration and confirm the receiver is ready.3. Send 30 commands at a permitted rate, each with a unique ID.4. Record each command’s send time and matching receiver-registration time.5. Calculate the delay for each command and report the mean, maximum and any missing commands.6. Repeat under each specified network condition.
-Confirmation | Quantity / units / precision | Command-registration latency: ms. Network bandwidth: Mbps. Record timestamp resolution and clock-synchronization uncertainty; both must support comparison against the specified latency limit.
-  | Pass/fail criteria | All commands are registered within the latency limit defined in SP-4.1.1. Missing commands count as failures. The numerical limit remains TBD in the specification.
-Feasibility | Risks / required clarification | Finalize the latency formula and its input values. A gateway response alone does not prove robot registration. Timestamps from different devices require synchronized clocks with measured uncertainty.
-  | Intermediate / integrated test | Use an instrumented mock receiver before robot integration. Repeat with the real robot receiver and representative network conditions.
+# SP-4.1.1 — Live Walkthrough Latency
 
+**Test ID:** VT-4.1.1  
+**Date last modified:** Sept 27, 2026
 
+| Section | Field | Description |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Measure the time between sending a control command from the App and registration of that command at the robot-side receiver. |
+|  | **Setup and tools** | Running App, API Gateway, IoT Gateway and robot-side receiver or mock. Use an automated command sender, unique command IDs and timestamped logs. Configure the network conditions specified in SP-4.1.1. |
+| **Procedure** | **Steps** | 1. Establish an authorized session and start a mock tour.<br>2. Record the network configuration and confirm the receiver is ready.<br>3. Send 30 commands at a permitted rate, each with a unique ID.<br>4. Record each command’s send time and matching receiver-registration time.<br>5. Calculate the delay for each command and report the mean, maximum and any missing commands.<br>6. Repeat under each specified network condition. |
+| **Confirmation** | **Quantity / units / precision** | Command-registration latency: ms.<br>Network bandwidth: Mbps.<br>Record timestamp resolution and clock-synchronization uncertainty; both must support comparison against the specified latency limit. |
+|  | **Pass/fail criteria** | All commands are registered within the latency limit defined in SP-4.1.1. Missing commands count as failures. The numerical limit remains TBD in the specification. |
+| **Feasibility** | **Risks / required clarification** | Finalize the latency formula and its input values. A gateway response alone does not prove robot registration. Timestamps from different devices require synchronized clocks with measured uncertainty. |
+|  | **Intermediate / integrated test** | Use an instrumented mock receiver before robot integration. Repeat with the real robot receiver and representative network conditions. |
 
 # SP-4.1.2 — Live Walkthrough Robot Access Authorization
 
