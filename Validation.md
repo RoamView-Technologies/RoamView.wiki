@@ -108,17 +108,17 @@
 # SP-4.1.7 — Streaming Service Transcoding Capacity
 
 **Test ID:** VT-4.1.7  
-**Date last modified:** Sept 27, 2026
+**Date last modified:** Sept 28, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify that the Streaming Service maintains the required video output within its compute and memory budgets. |
+|  | **Setup and tools** | Streaming Service on identified hardware or fixed container resources; representative video source; CPU/RAM metrics; frame counters; stream metadata and network monitoring. |
+| **Procedure** | **Steps** | 1. Configure the agreed input/output codecs, resolution and frame rate.<br>2. Start a 360 s representative stream and record startup separately.<br>3. Sample CPU, RAM and outbound traffic every second, retaining available peak measurements.<br>4. Check output dimensions, frame rate and frame counts at the API Gateway boundary.<br>5. Allow the pipeline to drain, then compare expected and received frames and report resource peaks. |
+| **Confirmation** | **Quantity / units / precision** | Compute: CPU-seconds per elapsed second, expressed as cores used on named hardware. RAM: MB. Throughput: Mbps. Resolution: px. Frame rate: fps. Dropped frames: exact count. Record monitor resolution and sampling interval. |
+|  | **Pass/fail criteria** | Zero dropped frames or reductions below the required resolution/frame rate; compute and RAM stay within P_ss/M_ss; outbound capacity supports BW_ss. Numerical budgets and measurement tolerances remain **TBD**. |
+| **Feasibility** | **Risks / required clarification** | Define CPU measurement consistently across core counts. Confirm whether transcoding occurs, the hardware used and how startup peaks are assessed. If resource limits apply continuously, 1 s samples alone may miss brief violations. |
+|  | **Intermediate / integrated test** | Replay recorded streams to verify processing and instrumentation. Repeat on the intended compute resources before accepting capacity results. |
 
 # SP-4.1.8 — API Gateway Relay Capacity
 
