@@ -78,17 +78,17 @@
 # SP-4.1.5 — Live Walkthrough Minimum Stream Resolution
 
 **Test ID:** VT-4.1.5  
-**Date last modified:** Sept 27, 2026
+**Date last modified:** Sept 28, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify that the encoded and rendered stream meets the minimum resolution and allows viewers to distinguish two boxes at 12 m. |
+|  | **Setup and tools** | Intended camera on a stationary mount, encoder, streaming pipeline, target viewing device, two 0.3 m boxes, measuring tape, stream metadata tools and five independent observers. Record lighting, box gap and display settings. |
+| **Procedure** | **Steps** | 1. Measure the boxes and position them 12 m from the camera with an agreed, recorded gap.<br>2. Configure the candidate resolution and agreed frame rate.<br>3. Check actual encoded and rendered dimensions.<br>4. Show the stream separately to five observers and ask whether they can distinguish two separate boxes. Record answers without coaching.<br>5. Repeat one supported resolution tier below the candidate.<br>6. Repeat with recorded smaller and larger box dimensions to check the feature-size assumption. |
+| **Confirmation** | **Quantity / units / precision** | Resolution: integer pixels. Distance: m, within ±0.5 m. Box dimension: m, within ±0.05 m. Recognition success: exact observer count and %. Frame rate: fps, with the card requesting ±1 fps. |
+|  | **Pass/fail criteria** | Encoded and rendered width ≥398 px and height ≥302 px, plus ≥90% observer success. With five observers, this requires **5/5**. A 640 × 480 stream is a candidate configuration to test. |
+| **Feasibility** | **Risks / required clarification** | Confirm box gap, lighting, viewing distance, aspect ratio and frame rate. Five observers give 20-percentage-point increments. If a lower resolution also passes, report this and revisit the derivation. |
+|  | **Intermediate / integrated test** | Use a stationary camera before mounting it on the robot. Repeat under representative robot movement and site conditions. |
 
 # SP-4.1.6 — IoT Gateway Video Relay Capacity
 
