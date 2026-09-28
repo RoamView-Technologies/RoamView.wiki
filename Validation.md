@@ -138,14 +138,14 @@
 # SP-4.1.9 — RoamView App Playback Capacity
 
 **Test ID:** VT-4.1.9  
-**Date last modified:** Sept 27, 2026
+**Date last modified:** Sept 28, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify smooth playback on the minimum supported client device. |
+|  | **Setup and tools** | Minimum supported device and browser, representative stream, browser performance/media statistics, device resource monitoring and playback instrumentation. |
+| **Procedure** | **Steps** | 1. Record the device, OS, browser, codec and hardware-decoding state.<br>2. Connect using the agreed network conditions.<br>3. Play the target stream for 360 s.<br>4. Record CPU/RAM, inbound traffic, rendered/dropped frames, playback stalls and buffer depth.<br>5. Measure receipt-to-render delay for identifiable frames.<br>6. Repeat for each minimum supported device/browser configuration. |
+| **Confirmation** | **Quantity / units / precision** | RAM: MB. CPU: normalized utilization on named hardware. Traffic: Mbps. Frame rate: fps. Dropped/buffered frames: integer counts. Stalls: count and duration. Receipt-to-render delay: ms. Record supported measurement resolution. |
+|  | **Pass/fail criteria** | Zero dropped/stuttered frames during the defined measurement interval; buffering ≤N_client_buffer; resource use within the agreed budgets; rendering delay within its allocation. Device class, numerical budgets and the measurable definition of a stall remain **TBD**. |
+| **Feasibility** | **Risks / required clarification** | Confirm hardware decoding on the minimum device. Browser metrics may report average buffering time rather than maximum queued frames; use suitable instrumentation to verify the actual specified limit. |
+|  | **Intermediate / integrated test** | Use a controlled video server before robot integration. Repeat with the complete system on the minimum supported device and representative network. |
