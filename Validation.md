@@ -24,7 +24,12 @@
 |---|---|---|
 | **Test definition** | **Objective** |Measure the time between sending a control command from the App and registration of that command at the robot-side receiver.|
 | | **Setup and tools** |Running App, API Gateway, IoT Gateway and robot-side receiver or mock. Use an automated command sender, unique command IDs and timestamped logs. Configure the network conditions specified in SP-4.1.1.|
-| **Procedure** | **Steps** | 1. Establish an authorized session and start a mock tour.2. Record the network configuration and confirm the receiver is ready.3. Send 30 commands at a permitted rate, each with a unique ID.4. Record each command’s send time and matching receiver-registration time.5. Calculate the delay for each command and report the mean, maximum and any missing commands.6. Repeat under each specified network condition.|
+| **Procedure** | **Steps** | 1. Establish an authorized session and start a mock tour.
+2. Record the network configuration and confirm the receiver is ready.
+3. Send 30 commands at a permitted rate, each with a unique ID.
+4. Record each command’s send time and matching receiver-registration time.
+5. Calculate the delay for each command and report the mean, maximum and any missing commands.
+6. Repeat under each specified network condition.|
 | **Confirmation** | **Quantity / units / precision** | |
 | | **Pass/fail criteria** | |
 | **Feasibility** | **Risks / required clarification** | |
