@@ -92,8 +92,6 @@
 
 # SP-4.1.6 — IoT Gateway Video Relay Capacity
 
-# SP-4.1.6 — IoT Gateway Video Relay Capacity
-
 **Test ID:** VT-4.1.6  
 **Date last modified:** Sept 28, 2026
 
