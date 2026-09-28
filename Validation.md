@@ -22,9 +22,7 @@
 
 | Section | Field | Description |
 |---|---|---|
-| **Test definition** | **Objective** |Measure the time between 
-sending a control command from the App and registration of that command at the robot-side receiver.
---|
+| **Test definition** | **Objective** |Measure the time between sending a control command from the App and registration of that command at the robot-side receiver.|
 | | **Setup and tools** | |
 | **Procedure** | **Steps** | |
 | **Confirmation** | **Quantity / units / precision** | |
