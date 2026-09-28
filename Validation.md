@@ -23,7 +23,8 @@
 | Section | Field | Description |
 |---|---|---|
 | **Test definition** | **Objective** |Measure the time between sending a control command from the App and registration of that command at the robot-side receiver.|
-| | **Setup and tools** | |
+| | **Setup and tools** |
+  | Running App, API Gateway, IoT Gateway and robot-side receiver or mock. Use an automated command sender, unique command IDs and timestamped logs. Configure the network conditions specified in SP-4.1.1.|
 | **Procedure** | **Steps** | |
 | **Confirmation** | **Quantity / units / precision** | |
 | | **Pass/fail criteria** | |
