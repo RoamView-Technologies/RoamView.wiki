@@ -18,8 +18,8 @@
   - [Overview](User-Interface-Design)
   - [Mockups](Mockups)
 - **7. Testing**
-  - [Validation](Validation)
   - [Overview](Testing-Plan-and-Report)
+  - [Validation](Validation)
   - [Hardware & Sensor Testing](Hardware-Testing)
   - [Test Coverage](Test-Code-Coverage)
   - [Acceptance Testing](Acceptance-Testing)
