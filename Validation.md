@@ -29,7 +29,7 @@
 3. Send 30 commands at a permitted rate, each with a unique ID.
 4. Record each command’s send time and matching receiver-registration time.
 5. Calculate the delay for each command and report the mean, maximum and any missing commands.
-6. Repeat under each specified network condition.|
+6. Repeat under each specified network condition.||
 | **Confirmation** | **Quantity / units / precision** | |
 | | **Pass/fail criteria** | |
 | **Feasibility** | **Risks / required clarification** | |
