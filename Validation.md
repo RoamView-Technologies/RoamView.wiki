@@ -123,17 +123,17 @@
 # SP-4.1.8 — API Gateway Relay Capacity
 
 **Test ID:** VT-4.1.8  
-**Date last modified:** Sept 27, 2026
+**Date last modified:** Sept 28, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify that the API Gateway supports authenticated control and video relay simultaneously without added data loss. |
+|  | **Setup and tools** | API Gateway, Streaming Service, App, authorized session, mock robot, request generator and CPU/RAM/network/connection monitoring. |
+| **Procedure** | **Steps** | 1. Establish one stream connection and one control connection.<br>2. Run the agreed video stream for 360 s.<br>3. Send valid commands at the agreed legitimate rate throughout the run.<br>4. Record connection continuity, CPU/RAM, outbound traffic and command delivery.<br>5. Compare video frames entering and leaving the gateway and measure added delay. |
+| **Confirmation** | **Quantity / units / precision** | Connections and dropped frames: integer counts. Compute: cores used on named hardware. RAM: MB. Outbound traffic: Mbps. Delay: ms. Record monitoring resolution and sampling interval. |
+|  | **Pass/fail criteria** | Both required connections remain supported; zero gateway-added frame drops; valid commands are delivered; resource use remains within P_api/M_api; outbound capacity supports BW_api. Resource budgets and permitted added delay remain **TBD**. |
+| **Feasibility** | **Risks / required clarification** | Confirm the actual video-routing path and resource limits. Compare video payload/frame delivery separately from total network traffic, which also includes protocol and control overhead. |
+|  | **Intermediate / integrated test** | Use recorded video and a mock robot. Repeat on the intended gateway deployment with the complete stream and control path. |
 
 # SP-4.1.9 — RoamView App Playback Capacity
 
