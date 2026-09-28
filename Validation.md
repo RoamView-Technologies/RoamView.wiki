@@ -36,14 +36,14 @@
 **Date last modified:** Sept 27, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify that commands containing invalid session tokens are rejected and never forwarded to the robot. |
+|  | **Setup and tools** | API Gateway, IoT Gateway and mock robot with received-command logs; API request script or tool; valid, expired and revoked test tokens. Assign a unique ID to each command. |
+| **Procedure** | **Steps** | 1. Acquire control and send 10 valid commands; confirm acceptance and delivery.<br>2. Send 10 commands without a token.<br>3. Send 10 commands with malformed tokens.<br>4. Send 10 commands with expired tokens.<br>5. Release a session’s control and send 10 commands using its revoked token.<br>6. Send 10 commands with a valid token altered by one byte without re-signing.<br>7. Check responses and gateway/receiver logs using command IDs; confirm no invalid command reached the robot. |
+| **Confirmation** | **Quantity / units / precision** | Exact counts of rejected and delivered commands. Rejection rate = rejected invalid commands ÷ 50 × 100%. With 50 requests, results change in increments of 2 percentage points. |
+|  | **Pass/fail criteria** | All 50 invalid commands rejected; zero invalid commands forwarded; all 10 valid commands accepted and delivered. Otherwise, fail. |
+| **Feasibility** | **Risks / required clarification** | Correct the specification’s ±1% precision wording. These cases verify the listed token categories; a separate test using a valid session that does not hold control is needed to confirm the single-controller requirement. |
+|  | **Intermediate / integrated test** | Execute against a mock robot before hardware integration. Repeat with the real receiver using safely observable commands. |
 
 # SP-4.1.3 — Live Walkthrough Control Lease
 
