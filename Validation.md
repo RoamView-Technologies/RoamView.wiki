@@ -78,74 +78,74 @@
 # SP-4.1.5 — Live Walkthrough Minimum Stream Resolution
 
 **Test ID:** VT-4.1.5  
-**Date last modified:** Sept 27, 2026
+**Date last modified:** Sept 28, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify that the encoded and rendered stream meets the minimum resolution and allows viewers to distinguish two boxes at 12 m. |
+|  | **Setup and tools** | Intended camera on a stationary mount, encoder, streaming pipeline, target viewing device, two 0.3 m boxes, measuring tape, stream metadata tools and five independent observers. Record lighting, box gap and display settings. |
+| **Procedure** | **Steps** | 1. Measure the boxes and position them 12 m from the camera with an agreed, recorded gap.<br>2. Configure the candidate resolution and agreed frame rate.<br>3. Check actual encoded and rendered dimensions.<br>4. Show the stream separately to five observers and ask whether they can distinguish two separate boxes. Record answers without coaching.<br>5. Repeat one supported resolution tier below the candidate.<br>6. Repeat with recorded smaller and larger box dimensions to check the feature-size assumption. |
+| **Confirmation** | **Quantity / units / precision** | Resolution: integer pixels. Distance: m, within ±0.5 m. Box dimension: m, within ±0.05 m. Recognition success: exact observer count and %. Frame rate: fps, with the card requesting ±1 fps. |
+|  | **Pass/fail criteria** | Encoded and rendered width ≥398 px and height ≥302 px, plus ≥90% observer success. With five observers, this requires **5/5**. A 640 × 480 stream is a candidate configuration to test. |
+| **Feasibility** | **Risks / required clarification** | Confirm box gap, lighting, viewing distance, aspect ratio and frame rate. Five observers give 20-percentage-point increments. If a lower resolution also passes, report this and revisit the derivation. |
+|  | **Intermediate / integrated test** | Use a stationary camera before mounting it on the robot. Repeat under representative robot movement and site conditions. |
 
 # SP-4.1.6 — IoT Gateway Video Relay Capacity
 
 **Test ID:** VT-4.1.6  
-**Date last modified:** Sept 27, 2026
+**Date last modified:** Sept 28, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify video relay throughput, buffer usage, frame preservation and gateway-added delay. |
+|  | **Setup and tools** | IoT Gateway connected to a repeatable encoded video source and Streaming Service. Use frame IDs/timestamps, network byte counters, buffer instrumentation and resource monitoring. Configure the agreed codec, resolution, frame rate and bitrate. |
+| **Procedure** | **Steps** | 1. Record source and gateway settings.<br>2. Stream a representative motion sequence for 360 s, corresponding to the maximum control-lease duration.<br>3. Measure ingress and egress separately in 1 s intervals.<br>4. Record maximum queued frames and buffer bytes.<br>5. Match incoming and outgoing frames after allowing the pipeline to drain.<br>6. Calculate gateway-added delay and verify that the gateway is configured for pass-through operation. |
+| **Confirmation** | **Quantity / units / precision** | Throughput = 8 × byte-count change ÷ elapsed seconds ÷ 1,000,000, in Mbps. Buffer memory: MB, where 1 MB = 1,000,000 bytes. Buffered/dropped frames: integer counts. Delay: ms. Record counter and timer resolution. |
+|  | **Pass/fail criteria** | Zero dropped frames; buffer depth ≤2 frames; buffer memory ≤M_gw; available ingress and egress capacity each meets BW_gw; added delay stays within its allocated budget. M_gw, BW_gw and the delay budget remain **TBD**. |
+| **Feasibility** | **Risks / required clarification** | Clarify whether BW_gw is specified per direction or as combined traffic. Total process RAM does not measure video-buffer RAM. Variable bitrate and keyframes may produce peaks hidden by average measurements. |
+|  | **Intermediate / integrated test** | Replay encoded footage without the robot. Repeat with the onboard encoder, intended gateway hardware and representative network. |
 
 # SP-4.1.7 — Streaming Service Transcoding Capacity
 
 **Test ID:** VT-4.1.7  
-**Date last modified:** Sept 27, 2026
+**Date last modified:** Sept 28, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify that the Streaming Service maintains the required video output within its compute and memory budgets. |
+|  | **Setup and tools** | Streaming Service on identified hardware or fixed container resources; representative video source; CPU/RAM metrics; frame counters; stream metadata and network monitoring. |
+| **Procedure** | **Steps** | 1. Configure the agreed input/output codecs, resolution and frame rate.<br>2. Start a 360 s representative stream and record startup separately.<br>3. Sample CPU, RAM and outbound traffic every second, retaining available peak measurements.<br>4. Check output dimensions, frame rate and frame counts at the API Gateway boundary.<br>5. Allow the pipeline to drain, then compare expected and received frames and report resource peaks. |
+| **Confirmation** | **Quantity / units / precision** | Compute: CPU-seconds per elapsed second, expressed as cores used on named hardware. RAM: MB. Throughput: Mbps. Resolution: px. Frame rate: fps. Dropped frames: exact count. Record monitor resolution and sampling interval. |
+|  | **Pass/fail criteria** | Zero dropped frames or reductions below the required resolution/frame rate; compute and RAM stay within P_ss/M_ss; outbound capacity supports BW_ss. Numerical budgets and measurement tolerances remain **TBD**. |
+| **Feasibility** | **Risks / required clarification** | Define CPU measurement consistently across core counts. Confirm whether transcoding occurs, the hardware used and how startup peaks are assessed. If resource limits apply continuously, 1 s samples alone may miss brief violations. |
+|  | **Intermediate / integrated test** | Replay recorded streams to verify processing and instrumentation. Repeat on the intended compute resources before accepting capacity results. |
 
 # SP-4.1.8 — API Gateway Relay Capacity
 
 **Test ID:** VT-4.1.8  
-**Date last modified:** Sept 27, 2026
+**Date last modified:** Sept 28, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify that the API Gateway supports authenticated control and video relay simultaneously without added data loss. |
+|  | **Setup and tools** | API Gateway, Streaming Service, App, authorized session, mock robot, request generator and CPU/RAM/network/connection monitoring. |
+| **Procedure** | **Steps** | 1. Establish one stream connection and one control connection.<br>2. Run the agreed video stream for 360 s.<br>3. Send valid commands at the agreed legitimate rate throughout the run.<br>4. Record connection continuity, CPU/RAM, outbound traffic and command delivery.<br>5. Compare video frames entering and leaving the gateway and measure added delay. |
+| **Confirmation** | **Quantity / units / precision** | Connections and dropped frames: integer counts. Compute: cores used on named hardware. RAM: MB. Outbound traffic: Mbps. Delay: ms. Record monitoring resolution and sampling interval. |
+|  | **Pass/fail criteria** | Both required connections remain supported; zero gateway-added frame drops; valid commands are delivered; resource use remains within P_api/M_api; outbound capacity supports BW_api. Resource budgets and permitted added delay remain **TBD**. |
+| **Feasibility** | **Risks / required clarification** | Confirm the actual video-routing path and resource limits. Compare video payload/frame delivery separately from total network traffic, which also includes protocol and control overhead. |
+|  | **Intermediate / integrated test** | Use recorded video and a mock robot. Repeat on the intended gateway deployment with the complete stream and control path. |
 
 # SP-4.1.9 — RoamView App Playback Capacity
 
 **Test ID:** VT-4.1.9  
-**Date last modified:** Sept 27, 2026
+**Date last modified:** Sept 28, 2026
 
 | Section | Field | Description |
-|---|---|---|
-| **Test definition** | **Objective** | |
-| | **Setup and tools** | |
-| **Procedure** | **Steps** | |
-| **Confirmation** | **Quantity / units / precision** | |
-| | **Pass/fail criteria** | |
-| **Feasibility** | **Risks / required clarification** | |
-| | **Intermediate / integrated test** | |
+| --- | --- | --- |
+| **Test definition** | **Objective** | Verify smooth playback on the minimum supported client device. |
+|  | **Setup and tools** | Minimum supported device and browser, representative stream, browser performance/media statistics, device resource monitoring and playback instrumentation. |
+| **Procedure** | **Steps** | 1. Record the device, OS, browser, codec and hardware-decoding state.<br>2. Connect using the agreed network conditions.<br>3. Play the target stream for 360 s.<br>4. Record CPU/RAM, inbound traffic, rendered/dropped frames, playback stalls and buffer depth.<br>5. Measure receipt-to-render delay for identifiable frames.<br>6. Repeat for each minimum supported device/browser configuration. |
+| **Confirmation** | **Quantity / units / precision** | RAM: MB. CPU: normalized utilization on named hardware. Traffic: Mbps. Frame rate: fps. Dropped/buffered frames: integer counts. Stalls: count and duration. Receipt-to-render delay: ms. Record supported measurement resolution. |
+|  | **Pass/fail criteria** | Zero dropped/stuttered frames during the defined measurement interval; buffering ≤N_client_buffer; resource use within the agreed budgets; rendering delay within its allocation. Device class, numerical budgets and the measurable definition of a stall remain **TBD**. |
+| **Feasibility** | **Risks / required clarification** | Confirm hardware decoding on the minimum device. Browser metrics may report average buffering time rather than maximum queued frames; use suitable instrumentation to verify the actual specified limit. |
+|  | **Intermediate / integrated test** | Use a controlled video server before robot integration. Repeat with the complete system on the minimum supported device and representative network. |
