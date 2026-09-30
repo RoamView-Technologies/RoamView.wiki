@@ -4,7 +4,13 @@
 # Verification Matrix
 
 | Specification ID | Test ID | Verification |
-|---|---|---|
+| --- | --- | --- |
+| SP-4.0.1 | VT-4.0.1 | Account Uniqueness |
+| SP-4.0.2 | VT-4.0.2 | Email Verification |
+| SP-4.0.3 | VT-4.0.3 | Authentication Data Capacity and Retention |
+| SP-4.0.4 | VT-4.0.4 | Mesh First-Load Time |
+| SP-4.0.5 | VT-4.0.5 | Mesh Reload Time |
+| SP-4.0.6 | VT-4.0.6 | Mesh History Retrieval |
 | SP-4.1.1 | VT-4.1.1 | Live Walkthrough Latency |
 | SP-4.1.2 | VT-4.1.2 | Live Walkthrough Robot Access Authorization |
 | SP-4.1.3 | VT-4.1.3 | Live Walkthrough Control Lease |
@@ -14,6 +20,14 @@
 | SP-4.1.7 | VT-4.1.7 | Streaming Service Transcoding Capacity |
 | SP-4.1.8 | VT-4.1.8 | API Gateway Relay Capacity |
 | SP-4.1.9 | VT-4.1.9 | RoamView App Playback Capacity |
+| SP-4.1.10 | VT-4.1.10 | App Backend Load Capacity |
+| SP-4.3.1 | VT-4.3.1 | Guest Account Public Browsing |
+| SP-4.3.2 | VT-4.3.2 | Guest Request Limitation |
+| SP-4.5.1 | VT-4.5.1 | Autonomous Inspection Video Recording |
+| SP-4.5.2 | VT-4.5.2 | Video Recording Save Time |
+| SP-4.5.3 | VT-4.5.3 | Reconstruction Frame Sampling Rate |
+| SP-4.5.4 | VT-4.5.4 | Reconstruction Data Capacity |
+| SP-4.5.5 | VT-4.5.5 | Reconstruction Compute Capacity |
 
 # SP-4.1.1 — Live Walkthrough Latency
 
