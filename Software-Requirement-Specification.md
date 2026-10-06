@@ -1,7 +1,7 @@
 This page documents the system's non-functional requirements (NFRs). That is, the quantified, testable thresholds that define how well the system must perform its functions, as opposed to what those functions are (see the User Stories page for the latter). Each requirement is tied to one or more use cases and is derived through a Card-Conversation-Confirmation format: an informal ask, its formalized requirement and the reasoning and assumptions used to derive it, and the objective test used to verify compliance. Requirements are organized by quality attribute (Performance, Security, Scalability, Capacity, Usability) and are traceable back to their originating use case via the Specification ID.
 
 # Non-Functional Requirements and Deployable Architecture
-<img width="75%" height="35%" alt="image" src="https://github.com/user-attachments/assets/64162d57-77db-43cd-a1e8-253e79a1a6bb" />
+<img width="75%" height="55%" alt="image" src="https://github.com/user-attachments/assets/fb481727-b77e-4297-96c8-abadd8ddd089" />
 
 # Specifications Matrix
 | Requirement | Specification ID | Subsystem(s)                                              | Related Card(s)                                                                        |
