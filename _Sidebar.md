@@ -12,6 +12,11 @@
   - [Component Specification](Component-Specification)
   - [Communication System](Communication-System)
   - [Software Architecture](Software-Architecture)
+    - [Use Cases](Use-Cases)
+    - [Data Model & Storage](Data-Model-and-Storage)
+    - **Services**
+      - [API Gateway](API-Gateway)
+      - [Processing Service](Processing-Service)
   - [Software Requirement Specification](Software-Requirement-Specification)
   - [External Libraries](External-Libraries)
 - **6. UI Design**
