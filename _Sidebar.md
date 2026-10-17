@@ -11,6 +11,7 @@
   - [Hardware Architecture](Hardware-Architecture)
   - [Component Specification](Component-Specification)
   - [Communication System](Communication-System)
+  - [Software Architecture Old](Software-Architecture-Old)
   - [Software Architecture](Software-Architecture)
     - [Use Cases](Use-Cases)
     - [Data Model & Storage](Data-Model-and-Storage)
