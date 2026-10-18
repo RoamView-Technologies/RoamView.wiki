@@ -19,6 +19,7 @@ See [External Libraries](External-Libraries) for the full list (ROS 2, Nav2, SLA
 - Services
   - [API Gateway](API-Gateway) · [repo](https://github.com/RoamView-Technologies/roamview-api-gateway)
   - [IoT Gateway](IoT-Gateway) · [repo](https://github.com/RoamView-Technologies/roamview-iot-gateway)
+  - [Streaming Service](Streaming-Service) · [repo](https://github.com/RoamView-Technologies/roamview-streaming-service)
   - [Processing Service](Processing-Service)
 
 ---

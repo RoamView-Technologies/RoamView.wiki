@@ -18,6 +18,7 @@
     - **Services**
       - [API Gateway](API-Gateway)
       - [IoT Gateway](IoT-Gateway)
+      - [Streaming Service](Streaming-Service)
       - [Processing Service](Processing-Service)
   - [Software Requirement Specification](Software-Requirement-Specification)
   - [External Libraries](External-Libraries)
