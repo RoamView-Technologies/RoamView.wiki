@@ -20,6 +20,8 @@
       - [IoT Gateway](IoT-Gateway)
       - [Streaming Service](Streaming-Service)
       - [Processing Service](Processing-Service)
+    - **Data Stores**
+      - [App DB](App-DB)
   - [Software Requirement Specification](Software-Requirement-Specification)
   - [External Libraries](External-Libraries)
 - **6. UI Design**
