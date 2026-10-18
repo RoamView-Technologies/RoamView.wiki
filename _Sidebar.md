@@ -17,6 +17,7 @@
     - [Data Model & Storage](Data-Model-and-Storage)
     - **Services**
       - [API Gateway](API-Gateway)
+      - [IoT Gateway](IoT-Gateway)
       - [Processing Service](Processing-Service)
   - [Software Requirement Specification](Software-Requirement-Specification)
   - [External Libraries](External-Libraries)

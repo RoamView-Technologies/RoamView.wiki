@@ -18,6 +18,7 @@ See [External Libraries](External-Libraries) for the full list (ROS 2, Nav2, SLA
 - [Data Model & Storage](Data-Model-and-Storage)
 - Services
   - [API Gateway](API-Gateway) · [repo](https://github.com/RoamView-Technologies/roamview-api-gateway)
+  - [IoT Gateway](IoT-Gateway) · [repo](https://github.com/RoamView-Technologies/roamview-iot-gateway)
   - [Processing Service](Processing-Service)
 
 ---
