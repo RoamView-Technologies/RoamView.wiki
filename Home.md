@@ -18,6 +18,7 @@
       - [API Gateway](API-Gateway)
       - [IoT Gateway](IoT-Gateway)
       - [Streaming Service](Streaming-Service)
+      - [Ingestion Service](Ingestion-Service)
       - [Processing Service](Processing-Service)
       - [Web Application](Web-Application)
     - **Data Stores**
