@@ -4,6 +4,7 @@
 <img width="75%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e04e9bcd-a05d-496a-8738-a69e4a593081" />
 
 ## System Diagram
+<img width="75%" height="50%" alt="image" src="https://github.com/user-attachments/assets/41bac4ca-a1d9-4ada-b90f-3f496a9ad72c" />
 
 ## Components
 - **Robot Software:** runs onboard (ROS 2 nodes, SLAM, Nav2)
