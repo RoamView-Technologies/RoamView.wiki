@@ -12,6 +12,16 @@
   - [Component Specification](Component-Specification)
   - [Communication System](Communication-System)
   - [Software Architecture](Software-Architecture)
+    - [Use Cases](Use-Cases)
+    - [Data Model & Storage](Data-Model-and-Storage)
+    - **Services**
+      - [API Gateway](API-Gateway)
+      - [IoT Gateway](IoT-Gateway)
+      - [Streaming Service](Streaming-Service)
+      - [Processing Service](Processing-Service)
+      - [Web Application](Web-Application)
+    - **Data Stores**
+      - [App DB](App-DB)
   - [Software Requirement Specification](Software-Requirement-Specification)
   - [External Libraries](External-Libraries)
 - **6. UI Design**
@@ -19,6 +29,7 @@
   - [Mockups](Mockups)
 - **7. Testing**
   - [Overview](Testing-Plan-and-Report)
+  - [Validation](Validation)
   - [Hardware & Sensor Testing](Hardware-Testing)
   - [Test Coverage](Test-Code-Coverage)
   - [Acceptance Testing](Acceptance-Testing)

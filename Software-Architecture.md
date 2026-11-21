@@ -3,6 +3,8 @@
 ## High-Level Diagram
 <img width="75%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e04e9bcd-a05d-496a-8738-a69e4a593081" />
 
+## System Diagram
+
 ## Components
 - **Robot Software:** runs onboard (ROS 2 nodes, SLAM, Nav2)
 - **Ingestion Service:** receives session data/video/map uploads from robot
@@ -77,25 +79,25 @@ flowchart LR
 
 ### Nodes
 
-| Node | Runs | Notes |
-|---|---|---|
-| **Robot (Raspberry Pi 5)** | ROS 2 nodes, session uploader | Buffers about 15 inspections locally if Wi-Fi drops. Uploads straight to object storage using pre-signed URLs |
-| **Client** | React web app, React Native app | Loads meshes and tiles from the CDN using signed URLs |
-| **App server** | API Gateway, IoT Gateway, Streaming Service, Ingestion Service | CPU only. Always on |
-| **Queue node** | Redis | Holds processing jobs between the Ingestion Service and the GPU workers |
-| **Managed PostgreSQL** | Metadata DB | Schema in [Data Model & Storage](Data-Model-and-Storage#data-model--storage) |
-| **Object storage + CDN** | Four buckets | Private buckets. Encrypted at rest |
-| **GPU processing node** | `roamview-processor` Docker image | Starts when jobs are waiting and shuts down when the queue is empty, so the team pays for the GPU only while it's working |
+| Node                       | Runs                                                           | Notes                                                                                                                     |
+| -------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| **Robot (Raspberry Pi 5)** | ROS 2 nodes, session uploader                                  | Buffers about 15 inspections locally if Wi-Fi drops. Uploads straight to object storage using pre-signed URLs             |
+| **Client**                 | React web app, React Native app                                | Loads meshes and tiles from the CDN using signed URLs                                                                     |
+| **App server**             | API Gateway, IoT Gateway, Streaming Service, Ingestion Service | CPU only. Always on                                                                                                       |
+| **Queue node**             | Redis                                                          | Holds processing jobs between the Ingestion Service and the GPU workers                                                   |
+| **Managed PostgreSQL**     | Metadata DB                                                    | Schema in [Data Model & Storage](Data-Model-and-Storage#data-model--storage)                                              |
+| **Object storage + CDN**   | Four buckets                                                   | Private buckets. Encrypted at rest                                                                                        |
+| **GPU processing node**    | `roamview-processor` Docker image                              | Starts when jobs are waiting and shuts down when the queue is empty, so the team pays for the GPU only while it's working |
 
 ### GPU / hardware requirements (GPU processing node)
 
-| Resource | Minimum | Recommended | Why |
-|---|---|---|---|
-| GPU | NVIDIA, CUDA-capable, 8 GB VRAM | 16 GB VRAM (e.g. T4 / RTX-class) | COLMAP SIFT extraction and matching run much faster on GPU. OpenMVS `DensifyPointCloud` has an optional CUDA build. COLMAP's own dense stereo requires CUDA, but the dense step here uses OpenMVS, so a CPU-only fallback is possible, just much slower |
-| CPU | 8 vCPU | 16 vCPU | Meshing and texturing (`ReconstructMesh`, `TextureMesh`) run mostly on the CPU |
-| RAM | 32 GB | 64 GB | Dense reconstruction of about 900 4K frames. Can be lowered with `--resolution-level 1` (half resolution) |
-| Scratch disk | 100 GB NVMe | 200 GB NVMe | Raw capture (~2.5 GB), undistorted images, depth maps, dense cloud, mesh |
-| Software | Docker, NVIDIA driver + Container Toolkit, CUDA 12 | — | COLMAP, OpenMVS and the tiling tool are packaged in one image |
+| Resource     | Minimum                                            | Recommended                      | Why                                                                                                                                                                                                                                                     |
+| ------------ | -------------------------------------------------- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| GPU          | NVIDIA, CUDA-capable, 8 GB VRAM                    | 16 GB VRAM (e.g. T4 / RTX-class) | COLMAP SIFT extraction and matching run much faster on GPU. OpenMVS `DensifyPointCloud` has an optional CUDA build. COLMAP's own dense stereo requires CUDA, but the dense step here uses OpenMVS, so a CPU-only fallback is possible, just much slower |
+| CPU          | 8 vCPU                                             | 16 vCPU                          | Meshing and texturing (`ReconstructMesh`, `TextureMesh`) run mostly on the CPU                                                                                                                                                                          |
+| RAM          | 32 GB                                              | 64 GB                            | Dense reconstruction of about 900 4K frames. Can be lowered with `--resolution-level 1` (half resolution)                                                                                                                                               |
+| Scratch disk | 100 GB NVMe                                        | 200 GB NVMe                      | Raw capture (~2.5 GB), undistorted images, depth maps, dense cloud, mesh                                                                                                                                                                                |
+| Software     | Docker, NVIDIA driver + Container Toolkit, CUDA 12 | —                                | COLMAP, OpenMVS and the tiling tool are packaged in one image                                                                                                                                                                                           |
 
 These are estimates for a 30-minute inspection (900 keyframes, see the capacity section of [Data Model & Storage](Data-Model-and-Storage#data-model--storage)). They should be confirmed by timing one real run on the chosen GPU node.
 

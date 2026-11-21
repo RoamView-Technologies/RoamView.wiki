@@ -11,7 +11,6 @@
   - [Hardware Architecture](Hardware-Architecture)
   - [Component Specification](Component-Specification)
   - [Communication System](Communication-System)
-  - [Software Architecture Old](Software-Architecture-Old)
   - [Software Architecture](Software-Architecture)
     - [Use Cases](Use-Cases)
     - [Data Model & Storage](Data-Model-and-Storage)
@@ -20,6 +19,7 @@
       - [IoT Gateway](IoT-Gateway)
       - [Streaming Service](Streaming-Service)
       - [Processing Service](Processing-Service)
+      - [Web Application](Web-Application)
     - **Data Stores**
       - [App DB](App-DB)
   - [Software Requirement Specification](Software-Requirement-Specification)
