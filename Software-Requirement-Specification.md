@@ -9,9 +9,9 @@ This page documents the system's non-functional requirements (NFRs): quantified,
 # Specifications Matrix
 | Requirement                                       | Specification ID | Subsystem(s)                                              | Related Card(s)                                                                        |
 | ------------------------------------------------- | ---------------- | --------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| One account per email                             | SP-4.0.1         | API Gateway                                               | —                                                                                      |
-| Password signups must verify their email          | SP-4.0.2         | API Gateway                                               | —                                                                                      |
-| Unverified accounts purged after 7 days           | SP-4.0.3         | API Gateway, PostgreSQL                                   | —                                                                                      |
+| One account per email                             | SP-4.4.1         | API Gateway                                               | —                                                                                      |
+| Password signups must verify their email          | SP-4.4.2         | API Gateway                                               | —                                                                                      |
+| Unverified accounts purged after 7 days           | SP-4.4.3         | API Gateway, App DB                                   | —                                                                                      |
 | First mesh view in ≈ 4.4 s                        | SP-4.0.4         | RoamView App, Object Storage                              | —                                                                                      |
 | Cached mesh reload in ≈ 600 ms                    | SP-4.0.5         | RoamView App                                              | —                                                                                      |
 | Mesh history list in ≤ 200 ms                     | SP-4.0.6         | RoamView App, API Gateway, PostgreSQL                     | —                                                                                      |
