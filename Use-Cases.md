@@ -35,22 +35,4 @@ Limited to use cases the actors (User / On-Site Admin) directly interact with in
 | UC-SA01 | SA      | Load Stats and Historical Data | System Admins                      | —            | —                   | —               |
 | UC-SA02 | SA      | Privatize Meshes               | System Admins                      | —            | —                   | —               |
 | UC-SA03 | SA      | Load Stats and Historical Data | Manage Accounts                    | —            | —                   | —               |
-### Implementation Details
-#### UC-GU01: Live Walkthrough
-<img width="75%" height="45%" alt="image" src="https://github.com/user-attachments/assets/023a48d7-cc2f-490e-81d7-cbdc1dc3a76d" />
-
-#### UC-GU03: Load publicly available meshes
-<img width="75%" height="52.5%" alt="image" src="https://github.com/user-attachments/assets/a9b8b399-bf4f-4829-8c35-92fa6a0a2d85" />
-
-#### UC-GU04: Load authorized private Meshes
-<img width="75%" height="52.5%" alt="image" src="https://github.com/user-attachments/assets/409edcc5-6c93-43b0-902a-7b2d52e292bc" />
-
-#### UC-GU08: Send Video Recording
-<img width="75%" height="37.5%" alt="image" src="https://github.com/user-attachments/assets/2e965caf-fd74-4ed7-b857-b29269b17f47" />
-
-#### UC-OA01: Schedule Inspections
-<img width="75%" height="45%" alt="image" src="https://github.com/user-attachments/assets/bf9e24b4-f07d-498d-b6b4-9753c93a60d0" />
-
-#### UC-OA03: Load Generated Meshes
-<img width="75%" height="63%" alt="image" src="https://github.com/user-attachments/assets/fc0ce82d-dc01-43ac-97fa-bef86d841eb1" />
 
