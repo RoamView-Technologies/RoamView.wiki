@@ -11,6 +11,7 @@
   - [Hardware Architecture](Hardware-Architecture)
   - [Component Specification](Component-Specification)
   - [Communication System](Communication-System)
+  - [Software Requirement Specification](Software-Requirement-Specification)
   - [Software Architecture](Software-Architecture)
     - [Use Cases](Use-Cases)
     - [Data Model & Storage](Data-Model-and-Storage)
@@ -23,7 +24,6 @@
       - [Web Application](Web-Application)
     - **Data Stores**
       - [App DB](App-DB)
-  - [Software Requirement Specification](Software-Requirement-Specification)
   - [External Libraries](External-Libraries)
 - **6. UI Design**
   - [Overview](User-Interface-Design)
