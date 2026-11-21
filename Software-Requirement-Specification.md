@@ -3,7 +3,8 @@ This page documents the system's non-functional requirements (NFRs): quantified,
 **How to read a card:** the **Let** row defines every variable. Variables are written in ***bold italics***. Assumptions are listed first, then each derivation step is computed in order, so every value in a formula is already defined above it. The last step is the result.
 
 # Non-Functional Requirements and Deployable Architecture
-<img width="75%" height="55%" alt="image" src="https://github.com/user-attachments/assets/fb481727-b77e-4297-96c8-abadd8ddd089" />
+<img width="75%" height="50%" alt="image" src="https://github.com/user-attachments/assets/da64d0bb-98b9-4552-adae-f162ee71efd4" />
+
 
 # Specifications Matrix
 | Requirement                                       | Specification ID | Subsystem(s)                                              | Related Card(s)                                                                        |
