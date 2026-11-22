@@ -2,6 +2,12 @@ Repository: [RoamView-Technologies/roamview-api-gateway](https://github.com/Roam
 
 The API Gateway is the single public entry point for the RoamView web and mobile clients. It runs on the always-on App server next to the IoT Gateway, Streaming Service and Ingestion Service (see the Deployment Diagram on the Software Architecture wiki page).
 
+## Class Diagram
+
+https://drive.google.com/file/d/1pasiK0fgwzGVizqs2OB-CUaFD89l5qJ3/view?usp=sharing
+
+## Packages Diagram
+
 ```mermaid
 flowchart TB
     subgraph GW["«module» roamview-api-gateway"]
@@ -33,7 +39,7 @@ flowchart TB
     MAIN -.->|«use»| STD
 ```
 
-## Packages
+### Packages
 
 | Package | Responsibility | Depends on |
 |---|---|---|
@@ -47,7 +53,7 @@ flowchart TB
 
 Dependencies only point downward: `cmd` → `server` → leaf packages. Leaf packages do not import each other (except `handlers` → `version`), so each can be tested on its own. Everything under `internal/` cannot be imported by other modules.
 
-## Planned packages (later tasks)
+### Planned packages (later tasks)
 
 | Package | Purpose | Related use cases |
 |---|---|---|
