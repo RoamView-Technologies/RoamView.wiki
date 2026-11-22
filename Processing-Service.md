@@ -2,6 +2,12 @@
 
 The Processing Service turns the raw capture of a finished session (RGB keyframes + depth + telemetry) into a textured mesh and a Cesium 3D tileset. It writes them back to object storage and registers them in PostgreSQL (see [Data Model & Storage](Data-Model-and-Storage#data-model--storage)).
 
+## Class Diagram
+
+https://drive.google.com/file/d/1XVHM6R6TBO71HNpgDWfgxh2njv6mCNeh/view?usp=sharing
+
+## Package Diagram
+
 ```mermaid
 flowchart LR
     ING["«component»<br/>Ingestion Service"]
