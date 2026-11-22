@@ -1,5 +1,9 @@
-## Class Diagrams
+## Class Diagram
+
+https://drive.google.com/file/d/1Nav26nTNfPH6GqcYdYjhfA6UTCtNGh3y/view?usp=sharing
+
 ### Backend / web domain model
+
 ```mermaid
 classDiagram
     direction TB
@@ -96,3 +100,5 @@ classDiagram
     User ..> Role : role
     Session ..> SessionMode : mode
 ```
+
+## Package Diagram
