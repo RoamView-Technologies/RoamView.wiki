@@ -4,6 +4,12 @@ The Streaming Service is the low-latency video relay of a Live Walkthrough. It r
 
 Related use cases: UC-GU01 Live Walkthrough, UC-GU07 Send Video Stream. Related specs: SP-4.1.1 (command latency), SP-4.1.6 (IoT Gateway video relay), SP-4.1.7 (Streaming Service relay capacity, ≤ 50 ms), SP-4.1.8 (API Gateway relay) in the [Software Requirement Specification](Software-Requirement-Specification).
 
+## Class Diagram
+
+https://drive.google.com/file/d/1WywpM3imk-BxrbI65Dal_-C_ilIfN0Me/view?usp=sharing
+
+## Package Diagram
+
 ```mermaid
 flowchart TB
     subgraph STR["«module» roamview-streaming-service"]
@@ -37,7 +43,7 @@ flowchart TB
     MAIN -.->|«use»| STD
 ```
 
-## Packages
+### Packages
 
 | Package | Responsibility | Depends on |
 |---|---|---|
@@ -51,7 +57,7 @@ flowchart TB
 
 Dependencies only point downward: `cmd` → `server` → `handlers` → leaf packages. Leaf packages (`session`, `middleware`, `config`, `version`) import nothing from this module, so each can be tested on its own. Everything under `internal/` cannot be imported by other modules.
 
-## Interfaces
+### Interfaces
 
 **Exposes**
 
@@ -77,7 +83,7 @@ The API Gateway forwards `/api/v1/streaming/*` here and strips that prefix, so a
 
 An incoming `X-Request-ID` header is kept, so a request can be traced across services.
 
-## Planned packages (later tasks)
+### Planned packages (later tasks)
 
 | Package | Purpose | Related use cases / specs |
 |---|---|---|
