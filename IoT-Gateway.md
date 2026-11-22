@@ -4,6 +4,12 @@ The IoT Gateway is the cloud end of the robot link. Robots connect to it over Wi
 
 Related use cases: UC-GU01 Live Walkthrough, UC-OA01 Schedule Inspections, UC-GU07 Send Video Stream. Related specs: SP-4.1.1 (command latency), SP-4.1.6 (video relay capacity) in the [Software Requirement Specification](Software-Requirement-Specification).
 
+## Class Diagram
+
+https://drive.google.com/file/d/1P2dS81GsyWP_tFATaCYjg4NiDeQBmgCX/view?usp=sharing
+
+## Package Diagram
+
 ```mermaid
 flowchart TB
     subgraph IOT["«module» roamview-iot-gateway"]
@@ -37,7 +43,7 @@ flowchart TB
     MAIN -.->|«use»| STD
 ```
 
-## Packages
+### Packages
 
 | Package | Responsibility | Depends on |
 |---|---|---|
@@ -51,7 +57,7 @@ flowchart TB
 
 Dependencies only point downward: `cmd` → `server` → `handlers` → leaf packages. Leaf packages (`robot`, `middleware`, `config`, `version`) import nothing from this module, so each can be tested on its own. Everything under `internal/` cannot be imported by other modules.
 
-## Interfaces
+### Interfaces
 
 **Exposes**
 | Route | Caller | Status |
@@ -73,7 +79,7 @@ Dependencies only point downward: `cmd` → `server` → `handlers` → leaf pac
 
 The API Gateway reaches this service through its `/api/v1/iot/*` proxy. An incoming `X-Request-ID` header is kept, so a request can be traced across services.
 
-## Planned packages (later tasks)
+### Planned packages (later tasks)
 
 | Package | Purpose | Related use cases / specs |
 |---|---|---|
