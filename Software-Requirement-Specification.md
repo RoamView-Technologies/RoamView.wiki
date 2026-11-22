@@ -7,31 +7,32 @@ This page documents the system's non-functional requirements (NFRs): quantified,
 
 
 # Specifications Matrix
-| Requirement                                                      | Specification ID | Subsystem(s)                                        | Related Card(s)                                                          |
-| ---------------------------------------------------------------- | ---------------- | --------------------------------------------------- | ------------------------------------------------------------------------ |
-| One account per email                                            | SP-4.2.1         | API Gateway                                         | [Story-4.2](https://github.com/RoamView-Technologies/RoamView/issues/28) |
-| Password signups (i.e non-Oauth signups) must verify their email | SP-4.2.2         | API Gateway                                         | [Story-4.2](https://github.com/RoamView-Technologies/RoamView/issues/28) |
-| Unverified accounts purged after 7 days for capacity management  | SP-4.2.3         | App DB                                              | [Story-4.2](https://github.com/RoamView-Technologies/RoamView/issues/28) |
-| First mesh view in ≈ 4.4 s                                       | SP-4.0.4         | RoamView App, Object Storage                        | —                                                                        |
-| Cached mesh reload in ≈ 600 ms                                   | SP-4.0.5         | RoamView App                                        | —                                                                        |
-| Mesh history list in ≤ 200 ms                                    | SP-4.0.6         | RoamView App, API Gateway, PostgreSQL               | —                                                                        |
-| Video delay ≤ 232 ms; stop command ≤ 468 ms                      | SP-4.1.1         | RoamView App, Streaming Service, IOT Gateway, Robot | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
-| Reject all invalid control commands                              | SP-4.1.2         | API Gateway                                         | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
-| Fair control-lease scheduling                                    | SP-4.1.3         | RoamView App, API Gateway                           | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
-| Rate-limit sessions to 8 req/s                                   | SP-4.1.4         | API Gateway                                         | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
-| Stream at least 640×360 @ 50 fps                                 | SP-4.1.5         | RoamView App                                        | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
-| IOT Gateway relays 24.6 Mbit/s per direction, ≤ 5 ms             | SP-4.1.6         | IOT Gateway                                         | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
-| Streaming Service relays 6.64 Mbit/s per direction, ≤ 3 ms       | SP-4.1.7         | Streaming Service                                   | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
-| API Gateway relays 18 Mbps, ≤ 50 ms                              | SP-4.1.8         | API Gateway                                         | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
-| App plays 1080p50 on hardware-decode devices                     | SP-4.1.9         | RoamView App                                        | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
-| Backend serves 20 users / 60 req/s                               | SP-4.1.10        | API Gateway                                         | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
-| Guests view public meshes only                                   | SP-4.3.1         | API Gateway, RoamView App                           | —                                                                        |
-| Rate-limit guests to 10 req / 10 s                               | SP-4.3.2         | API Gateway                                         | —                                                                        |
-| Save 30-min inspection video (≈ 563 MB)                          | SP-4.5.1         | Ingestion Service                                   | —                                                                        |
-| Video playable ≈ 4.3 min after session ends                      | SP-4.5.2         | Ingestion Service                                   | —                                                                        |
-| Keep ≤ 900 motion-triggered frames per inspection                | SP-4.5.3         | Processing Service                                  | —                                                                        |
-| Reconstruction data ≤ 2.5 GB per inspection                      | SP-4.5.4         | Object Storage                                      | —                                                                        |
-| TSDF fusion compute (to be measured)                             | SP-4.5.5         | Processing Service                                  | —                                                                        |
+
+| Requirement                                                         | Specification ID | Subsystem(s)                                        | Related Card(s)                                                          |
+| ------------------------------------------------------------------- | ---------------- | --------------------------------------------------- | ------------------------------------------------------------------------ |
+| One account per email                                               | SP-4.2.1         | API Gateway                                         | [Story-4.2](https://github.com/RoamView-Technologies/RoamView/issues/28) |
+| Password signups (i.e non-OAuth signups) must verify their email    | SP-4.2.2         | API Gateway                                         | [Story-4.2](https://github.com/RoamView-Technologies/RoamView/issues/28) |
+| Unverified accounts purged after 7 days for capacity management     | SP-4.2.3         | App DB                                              | [Story-4.2](https://github.com/RoamView-Technologies/RoamView/issues/28) |
+| First mesh view in ≈ 4.4 s                                          | SP-4.0.4         | RoamView App, Object Storage                        | —                                                                        |
+| Cached mesh reload in ≈ 600 ms                                      | SP-4.0.5         | RoamView App                                        | —                                                                        |
+| Mesh history list in ≤ 200 ms                                       | SP-4.0.6         | RoamView App, API Gateway, PostgreSQL               | —                                                                        |
+| Video delay ≤ 232 ms; stop command registered ≤ 468 ms              | SP-4.1.1         | RoamView App, Streaming Service, IOT Gateway, Robot | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
+| Reject 100% of invalid control commands                             | SP-4.1.2         | Streaming Service, IOT Gateway                      | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
+| Fair control-lease scheduling                                       | SP-4.1.3         | RoamView App, API Gateway                           | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
+| Rate-limit sessions to 8 req/s                                      | SP-4.1.4         | API Gateway                                         | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
+| Stream at least 640×360 @ 50 fps                                    | SP-4.1.5         | RoamView App                                        | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
+| IOT Gateway relays ≈ 24.6 Mbit/s, adding ≤ 5 ms                     | SP-4.1.6         | IOT Gateway                                         | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
+| Streaming Service relays ≈ 6.64 Mbit/s per direction, adding ≤ 3 ms | SP-4.1.7         | Streaming Service                                   | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
+| API Gateway issues access tokens for streaming authorization        | SP-4.1.8         | API Gateway, Streaming Service                      | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
+| App plays 1080p50 using hardware H.264 decoding                     | SP-4.1.9         | RoamView App, Streaming Service                     | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
+| Backend serves 20 users / 60 req/s                                  | SP-4.1.10        | API Gateway                                         | [Story-4.1](https://github.com/RoamView-Technologies/RoamView/issues/27) |
+| Guests view public meshes only                                      | SP-4.3.1         | API Gateway, RoamView App                           | —                                                                        |
+| Rate-limit guests to 10 req / 10 s                                  | SP-4.3.2         | API Gateway                                         | —                                                                        |
+| Save 30-min inspection video (≈ 563 MB)                             | SP-4.5.1         | Ingestion Service                                   | —                                                                        |
+| Video playable ≈ 4.3 min after session ends                         | SP-4.5.2         | Ingestion Service                                   | —                                                                        |
+| Keep ≤ 900 motion-triggered frames per inspection                   | SP-4.5.3         | Processing Service                                  | —                                                                        |
+| Reconstruction data ≤ 2.5 GB per inspection                         | SP-4.5.4         | Object Storage                                      | —                                                                        |
+| TSDF fusion compute (to be measured)                                | SP-4.5.5         | Processing Service                                  | —                                                                        |
 
 # <u>SP-4.2.1</u> - Auth Account Uniqueness (Security)
 **Date last modified: Nov 21, 2026**
