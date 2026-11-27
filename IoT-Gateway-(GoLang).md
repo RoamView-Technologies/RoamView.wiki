@@ -91,3 +91,6 @@ The API Gateway reaches this service through its `/api/v1/iot/*` proxy. An incom
 ## Running it
 
 See the [repo README](https://github.com/RoamView-Technologies/roamview-iot-gateway#readme) for run steps, configuration and CI.
+
+## External Libraries:
+https://github.com/coder/websocket
